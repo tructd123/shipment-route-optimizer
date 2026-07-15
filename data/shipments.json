@@ -1,0 +1,4606 @@
+[
+  {
+    "shipment_id": "S001",
+    "origin": "Shanghai",
+    "destination": "Rotterdam",
+    "cargo_type": "electronics",
+    "routes": [
+      {
+        "route_id": "R001_1",
+        "legs": [
+          {
+            "origin": "Shanghai",
+            "destination": "Singapore",
+            "mode": "sea",
+            "cost": 1802.81,
+            "transit_time": 1.6,
+            "delay_prob": 0.16
+          },
+          {
+            "origin": "Singapore",
+            "destination": "Suez Canal",
+            "mode": "sea",
+            "cost": 175.68,
+            "transit_time": 11.6,
+            "delay_prob": 0.28
+          },
+          {
+            "origin": "Suez Canal",
+            "destination": "Rotterdam",
+            "mode": "sea",
+            "cost": 852.57,
+            "transit_time": 26.9,
+            "delay_prob": 0.19
+          }
+        ],
+        "total_cost": 2831.06,
+        "total_transit_time": 40.1,
+        "avg_delay_prob": 0.21,
+        "congestion_risk": 0.45,
+        "geopolitical_risk": 0.1,
+        "archetype": "cheap_slow"
+      },
+      {
+        "route_id": "R001_2",
+        "legs": [
+          {
+            "origin": "Shanghai",
+            "destination": "Busan",
+            "mode": "sea",
+            "cost": 685.71,
+            "transit_time": 25.9,
+            "delay_prob": 0.32
+          },
+          {
+            "origin": "Busan",
+            "destination": "Suez Canal",
+            "mode": "sea",
+            "cost": 313.34,
+            "transit_time": 7.1,
+            "delay_prob": 0.31
+          },
+          {
+            "origin": "Suez Canal",
+            "destination": "Rotterdam",
+            "mode": "rail",
+            "cost": 1929.09,
+            "transit_time": 7.4,
+            "delay_prob": 0.26
+          }
+        ],
+        "total_cost": 2928.14,
+        "total_transit_time": 40.4,
+        "avg_delay_prob": 0.297,
+        "congestion_risk": 0.34,
+        "geopolitical_risk": 0.24,
+        "archetype": "cheap_slow"
+      },
+      {
+        "route_id": "R001_3",
+        "legs": [
+          {
+            "origin": "Shanghai",
+            "destination": "Hong Kong",
+            "mode": "sea",
+            "cost": 1190.35,
+            "transit_time": 3.2,
+            "delay_prob": 0.17
+          },
+          {
+            "origin": "Hong Kong",
+            "destination": "Cape of Good Hope",
+            "mode": "sea",
+            "cost": 797.54,
+            "transit_time": 15.9,
+            "delay_prob": 0.17
+          },
+          {
+            "origin": "Cape of Good Hope",
+            "destination": "Rotterdam",
+            "mode": "sea",
+            "cost": 973.28,
+            "transit_time": 20.2,
+            "delay_prob": 0.28
+          }
+        ],
+        "total_cost": 2961.17,
+        "total_transit_time": 39.3,
+        "avg_delay_prob": 0.207,
+        "congestion_risk": 0.34,
+        "geopolitical_risk": 0.15,
+        "archetype": "cheap_slow"
+      },
+      {
+        "route_id": "R001_4",
+        "legs": [
+          {
+            "origin": "Shanghai",
+            "destination": "Colombo",
+            "mode": "air",
+            "cost": 2919.36,
+            "transit_time": 10.0,
+            "delay_prob": 0.15
+          },
+          {
+            "origin": "Colombo",
+            "destination": "Piraeus",
+            "mode": "air",
+            "cost": 2744.1,
+            "transit_time": 2.2,
+            "delay_prob": 0.11
+          },
+          {
+            "origin": "Piraeus",
+            "destination": "Rotterdam",
+            "mode": "air",
+            "cost": 770.97,
+            "transit_time": 5.2,
+            "delay_prob": 0.13
+          }
+        ],
+        "total_cost": 6434.43,
+        "total_transit_time": 17.4,
+        "avg_delay_prob": 0.13,
+        "congestion_risk": 0.15,
+        "geopolitical_risk": 0.05,
+        "archetype": "fast_expensive"
+      },
+      {
+        "route_id": "R001_5",
+        "legs": [
+          {
+            "origin": "Shanghai",
+            "destination": "Singapore",
+            "mode": "sea",
+            "cost": 393.71,
+            "transit_time": 4.9,
+            "delay_prob": 0.24
+          },
+          {
+            "origin": "Singapore",
+            "destination": "Suez Canal",
+            "mode": "sea",
+            "cost": 1759.55,
+            "transit_time": 10.2,
+            "delay_prob": 0.14
+          },
+          {
+            "origin": "Suez Canal",
+            "destination": "Rotterdam",
+            "mode": "sea",
+            "cost": 1635.37,
+            "transit_time": 6.1,
+            "delay_prob": 0.18
+          }
+        ],
+        "total_cost": 3788.63,
+        "total_transit_time": 21.2,
+        "avg_delay_prob": 0.187,
+        "congestion_risk": 0.3,
+        "geopolitical_risk": 0.23,
+        "archetype": "balanced"
+      }
+    ]
+  },
+  {
+    "shipment_id": "S002",
+    "origin": "Mumbai",
+    "destination": "New York",
+    "cargo_type": "textiles",
+    "routes": [
+      {
+        "route_id": "R002_1",
+        "legs": [
+          {
+            "origin": "Mumbai",
+            "destination": "Colombo",
+            "mode": "road",
+            "cost": 181.35,
+            "transit_time": 0.6,
+            "delay_prob": 0.25
+          },
+          {
+            "origin": "Colombo",
+            "destination": "Suez Canal",
+            "mode": "air",
+            "cost": 1037.72,
+            "transit_time": 3.6,
+            "delay_prob": 0.1
+          },
+          {
+            "origin": "Suez Canal",
+            "destination": "Algeciras",
+            "mode": "sea",
+            "cost": 1310.0,
+            "transit_time": 9.4,
+            "delay_prob": 0.2
+          },
+          {
+            "origin": "Algeciras",
+            "destination": "New York",
+            "mode": "sea",
+            "cost": 698.2,
+            "transit_time": 5.0,
+            "delay_prob": 0.14
+          }
+        ],
+        "total_cost": 3227.27,
+        "total_transit_time": 18.6,
+        "avg_delay_prob": 0.173,
+        "congestion_risk": 0.18,
+        "geopolitical_risk": 0.17,
+        "archetype": "balanced"
+      },
+      {
+        "route_id": "R002_2",
+        "legs": [
+          {
+            "origin": "Mumbai",
+            "destination": "Jebel Ali",
+            "mode": "sea",
+            "cost": 2208.19,
+            "transit_time": 2.7,
+            "delay_prob": 0.14
+          },
+          {
+            "origin": "Jebel Ali",
+            "destination": "Gibraltar",
+            "mode": "sea",
+            "cost": 664.05,
+            "transit_time": 13.7,
+            "delay_prob": 0.19
+          },
+          {
+            "origin": "Gibraltar",
+            "destination": "New York",
+            "mode": "sea",
+            "cost": 1262.07,
+            "transit_time": 13.1,
+            "delay_prob": 0.21
+          }
+        ],
+        "total_cost": 4134.31,
+        "total_transit_time": 29.5,
+        "avg_delay_prob": 0.18,
+        "congestion_risk": 0.34,
+        "geopolitical_risk": 0.18,
+        "archetype": "balanced"
+      },
+      {
+        "route_id": "R002_3",
+        "legs": [
+          {
+            "origin": "Mumbai",
+            "destination": "Singapore",
+            "mode": "rail",
+            "cost": 19.19,
+            "transit_time": 24.2,
+            "delay_prob": 0.33
+          },
+          {
+            "origin": "Singapore",
+            "destination": "Cape of Good Hope",
+            "mode": "sea",
+            "cost": 915.63,
+            "transit_time": 9.0,
+            "delay_prob": 0.17
+          },
+          {
+            "origin": "Cape of Good Hope",
+            "destination": "New York",
+            "mode": "sea",
+            "cost": 865.98,
+            "transit_time": 1.7,
+            "delay_prob": 0.16
+          }
+        ],
+        "total_cost": 1800.8,
+        "total_transit_time": 34.9,
+        "avg_delay_prob": 0.22,
+        "congestion_risk": 0.44,
+        "geopolitical_risk": 0.13,
+        "archetype": "cheap_slow"
+      },
+      {
+        "route_id": "R002_4",
+        "legs": [
+          {
+            "origin": "Mumbai",
+            "destination": "Mundra",
+            "mode": "air",
+            "cost": 1071.26,
+            "transit_time": 4.1,
+            "delay_prob": 0.15
+          },
+          {
+            "origin": "Mundra",
+            "destination": "Suez Canal",
+            "mode": "air",
+            "cost": 3526.05,
+            "transit_time": 5.5,
+            "delay_prob": 0.09
+          },
+          {
+            "origin": "Suez Canal",
+            "destination": "Valencia",
+            "mode": "sea",
+            "cost": 1710.17,
+            "transit_time": 1.5,
+            "delay_prob": 0.06
+          },
+          {
+            "origin": "Valencia",
+            "destination": "New York",
+            "mode": "air",
+            "cost": 856.01,
+            "transit_time": 2.4,
+            "delay_prob": 0.08
+          }
+        ],
+        "total_cost": 7163.49,
+        "total_transit_time": 13.5,
+        "avg_delay_prob": 0.095,
+        "congestion_risk": 0.15,
+        "geopolitical_risk": 0.08,
+        "archetype": "fast_expensive"
+      }
+    ]
+  },
+  {
+    "shipment_id": "S003",
+    "origin": "Sao Paulo",
+    "destination": "Hamburg",
+    "cargo_type": "agricultural",
+    "routes": [
+      {
+        "route_id": "R003_1",
+        "legs": [
+          {
+            "origin": "Sao Paulo",
+            "destination": "Santos",
+            "mode": "air",
+            "cost": 4635.71,
+            "transit_time": 11.2,
+            "delay_prob": 0.14
+          },
+          {
+            "origin": "Santos",
+            "destination": "Las Palmas",
+            "mode": "air",
+            "cost": 382.11,
+            "transit_time": 3.6,
+            "delay_prob": 0.1
+          },
+          {
+            "origin": "Las Palmas",
+            "destination": "Hamburg",
+            "mode": "sea",
+            "cost": 1283.48,
+            "transit_time": 2.2,
+            "delay_prob": 0.13
+          }
+        ],
+        "total_cost": 6301.3,
+        "total_transit_time": 17.0,
+        "avg_delay_prob": 0.123,
+        "congestion_risk": 0.12,
+        "geopolitical_risk": 0.11,
+        "archetype": "fast_expensive"
+      },
+      {
+        "route_id": "R003_2",
+        "legs": [
+          {
+            "origin": "Sao Paulo",
+            "destination": "Buenos Aires",
+            "mode": "sea",
+            "cost": 731.03,
+            "transit_time": 4.3,
+            "delay_prob": 0.32
+          },
+          {
+            "origin": "Buenos Aires",
+            "destination": "Dakar",
+            "mode": "sea",
+            "cost": 675.17,
+            "transit_time": 17.7,
+            "delay_prob": 0.19
+          },
+          {
+            "origin": "Dakar",
+            "destination": "Hamburg",
+            "mode": "sea",
+            "cost": 986.81,
+            "transit_time": 14.9,
+            "delay_prob": 0.23
+          }
+        ],
+        "total_cost": 2393.01,
+        "total_transit_time": 36.9,
+        "avg_delay_prob": 0.247,
+        "congestion_risk": 0.31,
+        "geopolitical_risk": 0.33,
+        "archetype": "cheap_slow"
+      },
+      {
+        "route_id": "R003_3",
+        "legs": [
+          {
+            "origin": "Sao Paulo",
+            "destination": "Itajai",
+            "mode": "sea",
+            "cost": 1412.73,
+            "transit_time": 8.7,
+            "delay_prob": 0.23
+          },
+          {
+            "origin": "Itajai",
+            "destination": "Lisbon",
+            "mode": "sea",
+            "cost": 129.86,
+            "transit_time": 10.1,
+            "delay_prob": 0.17
+          },
+          {
+            "origin": "Lisbon",
+            "destination": "Hamburg",
+            "mode": "sea",
+            "cost": 2565.24,
+            "transit_time": 9.6,
+            "delay_prob": 0.16
+          }
+        ],
+        "total_cost": 4107.83,
+        "total_transit_time": 28.4,
+        "avg_delay_prob": 0.187,
+        "congestion_risk": 0.24,
+        "geopolitical_risk": 0.25,
+        "archetype": "balanced"
+      }
+    ]
+  },
+  {
+    "shipment_id": "S004",
+    "origin": "Los Angeles",
+    "destination": "Tokyo",
+    "cargo_type": "machinery",
+    "routes": [
+      {
+        "route_id": "R004_1",
+        "legs": [
+          {
+            "origin": "Los Angeles",
+            "destination": "Honolulu",
+            "mode": "sea",
+            "cost": 1262.12,
+            "transit_time": 14.5,
+            "delay_prob": 0.16
+          },
+          {
+            "origin": "Honolulu",
+            "destination": "Tokyo",
+            "mode": "road",
+            "cost": 754.6,
+            "transit_time": 20.0,
+            "delay_prob": 0.25
+          }
+        ],
+        "total_cost": 2016.72,
+        "total_transit_time": 34.5,
+        "avg_delay_prob": 0.205,
+        "congestion_risk": 0.29,
+        "geopolitical_risk": 0.34,
+        "archetype": "cheap_slow"
+      },
+      {
+        "route_id": "R004_2",
+        "legs": [
+          {
+            "origin": "Los Angeles",
+            "destination": "Vancouver",
+            "mode": "sea",
+            "cost": 838.0,
+            "transit_time": 1.3,
+            "delay_prob": 0.45
+          },
+          {
+            "origin": "Vancouver",
+            "destination": "Busan",
+            "mode": "sea",
+            "cost": 950.92,
+            "transit_time": 9.8,
+            "delay_prob": 0.4
+          },
+          {
+            "origin": "Busan",
+            "destination": "Tokyo",
+            "mode": "rail",
+            "cost": 331.24,
+            "transit_time": 2.7,
+            "delay_prob": 0.43
+          }
+        ],
+        "total_cost": 2120.16,
+        "total_transit_time": 13.8,
+        "avg_delay_prob": 0.427,
+        "congestion_risk": 0.51,
+        "geopolitical_risk": 0.75,
+        "archetype": "risky_shortcut"
+      },
+      {
+        "route_id": "R004_3",
+        "legs": [
+          {
+            "origin": "Los Angeles",
+            "destination": "Long Beach",
+            "mode": "rail",
+            "cost": 3304.25,
+            "transit_time": 7.0,
+            "delay_prob": 0.15
+          },
+          {
+            "origin": "Long Beach",
+            "destination": "Yokohama",
+            "mode": "sea",
+            "cost": 1475.78,
+            "transit_time": 0.7,
+            "delay_prob": 0.06
+          },
+          {
+            "origin": "Yokohama",
+            "destination": "Tokyo",
+            "mode": "rail",
+            "cost": 1555.37,
+            "transit_time": 4.3,
+            "delay_prob": 0.08
+          }
+        ],
+        "total_cost": 6335.4,
+        "total_transit_time": 12.0,
+        "avg_delay_prob": 0.097,
+        "congestion_risk": 0.28,
+        "geopolitical_risk": 0.18,
+        "archetype": "fast_expensive"
+      },
+      {
+        "route_id": "R004_4",
+        "legs": [
+          {
+            "origin": "Los Angeles",
+            "destination": "Seattle",
+            "mode": "sea",
+            "cost": 1522.35,
+            "transit_time": 11.9,
+            "delay_prob": 0.22
+          },
+          {
+            "origin": "Seattle",
+            "destination": "Kobe",
+            "mode": "rail",
+            "cost": 1284.6,
+            "transit_time": 7.9,
+            "delay_prob": 0.2
+          },
+          {
+            "origin": "Kobe",
+            "destination": "Tokyo",
+            "mode": "sea",
+            "cost": 1116.87,
+            "transit_time": 0.5,
+            "delay_prob": 0.12
+          }
+        ],
+        "total_cost": 3923.82,
+        "total_transit_time": 20.3,
+        "avg_delay_prob": 0.18,
+        "congestion_risk": 0.18,
+        "geopolitical_risk": 0.18,
+        "archetype": "balanced"
+      }
+    ]
+  },
+  {
+    "shipment_id": "S005",
+    "origin": "Dubai",
+    "destination": "London",
+    "cargo_type": "luxury_goods",
+    "routes": [
+      {
+        "route_id": "R005_1",
+        "legs": [
+          {
+            "origin": "Dubai",
+            "destination": "Jebel Ali",
+            "mode": "sea",
+            "cost": 219.82,
+            "transit_time": 4.6,
+            "delay_prob": 0.3
+          },
+          {
+            "origin": "Jebel Ali",
+            "destination": "Piraeus",
+            "mode": "sea",
+            "cost": 406.8,
+            "transit_time": 21.0,
+            "delay_prob": 0.2
+          },
+          {
+            "origin": "Piraeus",
+            "destination": "Felixstowe",
+            "mode": "sea",
+            "cost": 753.87,
+            "transit_time": 13.7,
+            "delay_prob": 0.26
+          },
+          {
+            "origin": "Felixstowe",
+            "destination": "London",
+            "mode": "sea",
+            "cost": 704.55,
+            "transit_time": 0.5,
+            "delay_prob": 0.15
+          }
+        ],
+        "total_cost": 2085.04,
+        "total_transit_time": 39.8,
+        "avg_delay_prob": 0.228,
+        "congestion_risk": 0.47,
+        "geopolitical_risk": 0.33,
+        "archetype": "cheap_slow"
+      },
+      {
+        "route_id": "R005_2",
+        "legs": [
+          {
+            "origin": "Dubai",
+            "destination": "Salalah",
+            "mode": "sea",
+            "cost": 2179.58,
+            "transit_time": 7.3,
+            "delay_prob": 0.13
+          },
+          {
+            "origin": "Salalah",
+            "destination": "Algeciras",
+            "mode": "air",
+            "cost": 554.12,
+            "transit_time": 6.5,
+            "delay_prob": 0.12
+          },
+          {
+            "origin": "Algeciras",
+            "destination": "Southampton",
+            "mode": "sea",
+            "cost": 476.86,
+            "transit_time": 7.0,
+            "delay_prob": 0.23
+          },
+          {
+            "origin": "Southampton",
+            "destination": "London",
+            "mode": "sea",
+            "cost": 1153.41,
+            "transit_time": 7.3,
+            "delay_prob": 0.19
+          }
+        ],
+        "total_cost": 4363.97,
+        "total_transit_time": 28.1,
+        "avg_delay_prob": 0.167,
+        "congestion_risk": 0.38,
+        "geopolitical_risk": 0.23,
+        "archetype": "balanced"
+      },
+      {
+        "route_id": "R005_3",
+        "legs": [
+          {
+            "origin": "Dubai",
+            "destination": "Jeddah",
+            "mode": "road",
+            "cost": 2919.08,
+            "transit_time": 4.5,
+            "delay_prob": 0.23
+          },
+          {
+            "origin": "Jeddah",
+            "destination": "Genoa",
+            "mode": "air",
+            "cost": 82.09,
+            "transit_time": 12.5,
+            "delay_prob": 0.14
+          },
+          {
+            "origin": "Genoa",
+            "destination": "London",
+            "mode": "road",
+            "cost": 2439.36,
+            "transit_time": 10.8,
+            "delay_prob": 0.12
+          }
+        ],
+        "total_cost": 5440.53,
+        "total_transit_time": 27.8,
+        "avg_delay_prob": 0.163,
+        "congestion_risk": 0.36,
+        "geopolitical_risk": 0.13,
+        "archetype": "balanced"
+      },
+      {
+        "route_id": "R005_4",
+        "legs": [
+          {
+            "origin": "Dubai",
+            "destination": "Muscat",
+            "mode": "air",
+            "cost": 1886.97,
+            "transit_time": 1.0,
+            "delay_prob": 0.08
+          },
+          {
+            "origin": "Muscat",
+            "destination": "Suez Canal",
+            "mode": "rail",
+            "cost": 4917.56,
+            "transit_time": 1.8,
+            "delay_prob": 0.09
+          },
+          {
+            "origin": "Suez Canal",
+            "destination": "Antwerp",
+            "mode": "rail",
+            "cost": 1407.2,
+            "transit_time": 4.6,
+            "delay_prob": 0.1
+          },
+          {
+            "origin": "Antwerp",
+            "destination": "London",
+            "mode": "rail",
+            "cost": 146.32,
+            "transit_time": 5.2,
+            "delay_prob": 0.06
+          }
+        ],
+        "total_cost": 8358.05,
+        "total_transit_time": 12.6,
+        "avg_delay_prob": 0.083,
+        "congestion_risk": 0.14,
+        "geopolitical_risk": 0.19,
+        "archetype": "fast_expensive"
+      }
+    ]
+  },
+  {
+    "shipment_id": "S006",
+    "origin": "Ho Chi Minh City",
+    "destination": "Los Angeles",
+    "cargo_type": "garments",
+    "routes": [
+      {
+        "route_id": "R006_1",
+        "legs": [
+          {
+            "origin": "Ho Chi Minh City",
+            "destination": "Singapore",
+            "mode": "sea",
+            "cost": 648.78,
+            "transit_time": 33.2,
+            "delay_prob": 0.24
+          },
+          {
+            "origin": "Singapore",
+            "destination": "Busan",
+            "mode": "sea",
+            "cost": 1463.25,
+            "transit_time": 7.0,
+            "delay_prob": 0.31
+          },
+          {
+            "origin": "Busan",
+            "destination": "Los Angeles",
+            "mode": "sea",
+            "cost": 171.93,
+            "transit_time": 1.6,
+            "delay_prob": 0.34
+          }
+        ],
+        "total_cost": 2283.96,
+        "total_transit_time": 41.8,
+        "avg_delay_prob": 0.297,
+        "congestion_risk": 0.3,
+        "geopolitical_risk": 0.21,
+        "archetype": "cheap_slow"
+      },
+      {
+        "route_id": "R006_2",
+        "legs": [
+          {
+            "origin": "Ho Chi Minh City",
+            "destination": "Hong Kong",
+            "mode": "air",
+            "cost": 3895.28,
+            "transit_time": 7.5,
+            "delay_prob": 0.08
+          },
+          {
+            "origin": "Hong Kong",
+            "destination": "Yokohama",
+            "mode": "sea",
+            "cost": 4146.76,
+            "transit_time": 4.2,
+            "delay_prob": 0.11
+          },
+          {
+            "origin": "Yokohama",
+            "destination": "Los Angeles",
+            "mode": "air",
+            "cost": 779.02,
+            "transit_time": 5.5,
+            "delay_prob": 0.12
+          }
+        ],
+        "total_cost": 8821.06,
+        "total_transit_time": 17.2,
+        "avg_delay_prob": 0.103,
+        "congestion_risk": 0.25,
+        "geopolitical_risk": 0.08,
+        "archetype": "fast_expensive"
+      },
+      {
+        "route_id": "R006_3",
+        "legs": [
+          {
+            "origin": "Ho Chi Minh City",
+            "destination": "Cai Mep",
+            "mode": "sea",
+            "cost": 2735.88,
+            "transit_time": 10.5,
+            "delay_prob": 0.17
+          },
+          {
+            "origin": "Cai Mep",
+            "destination": "Kaohsiung",
+            "mode": "air",
+            "cost": 997.17,
+            "transit_time": 8.1,
+            "delay_prob": 0.18
+          },
+          {
+            "origin": "Kaohsiung",
+            "destination": "Los Angeles",
+            "mode": "air",
+            "cost": 689.72,
+            "transit_time": 4.3,
+            "delay_prob": 0.24
+          }
+        ],
+        "total_cost": 4422.77,
+        "total_transit_time": 22.9,
+        "avg_delay_prob": 0.197,
+        "congestion_risk": 0.31,
+        "geopolitical_risk": 0.14,
+        "archetype": "balanced"
+      },
+      {
+        "route_id": "R006_4",
+        "legs": [
+          {
+            "origin": "Ho Chi Minh City",
+            "destination": "Laem Chabang",
+            "mode": "rail",
+            "cost": 199.09,
+            "transit_time": 9.6,
+            "delay_prob": 0.16
+          },
+          {
+            "origin": "Laem Chabang",
+            "destination": "Shanghai",
+            "mode": "sea",
+            "cost": 2029.59,
+            "transit_time": 25.1,
+            "delay_prob": 0.27
+          },
+          {
+            "origin": "Shanghai",
+            "destination": "Los Angeles",
+            "mode": "road",
+            "cost": 500.72,
+            "transit_time": 4.6,
+            "delay_prob": 0.24
+          }
+        ],
+        "total_cost": 2729.4,
+        "total_transit_time": 39.3,
+        "avg_delay_prob": 0.223,
+        "congestion_risk": 0.39,
+        "geopolitical_risk": 0.28,
+        "archetype": "cheap_slow"
+      }
+    ]
+  },
+  {
+    "shipment_id": "S007",
+    "origin": "Sydney",
+    "destination": "Dubai",
+    "cargo_type": "raw_materials",
+    "routes": [
+      {
+        "route_id": "R007_1",
+        "legs": [
+          {
+            "origin": "Sydney",
+            "destination": "Melbourne",
+            "mode": "sea",
+            "cost": 3597.12,
+            "transit_time": 2.2,
+            "delay_prob": 0.1
+          },
+          {
+            "origin": "Melbourne",
+            "destination": "Singapore",
+            "mode": "road",
+            "cost": 3688.52,
+            "transit_time": 0.9,
+            "delay_prob": 0.07
+          },
+          {
+            "origin": "Singapore",
+            "destination": "Dubai",
+            "mode": "road",
+            "cost": 510.55,
+            "transit_time": 5.0,
+            "delay_prob": 0.1
+          }
+        ],
+        "total_cost": 7796.19,
+        "total_transit_time": 8.1,
+        "avg_delay_prob": 0.09,
+        "congestion_risk": 0.23,
+        "geopolitical_risk": 0.2,
+        "archetype": "fast_expensive"
+      },
+      {
+        "route_id": "R007_2",
+        "legs": [
+          {
+            "origin": "Sydney",
+            "destination": "Brisbane",
+            "mode": "air",
+            "cost": 1799.66,
+            "transit_time": 7.9,
+            "delay_prob": 0.23
+          },
+          {
+            "origin": "Brisbane",
+            "destination": "Colombo",
+            "mode": "sea",
+            "cost": 1236.86,
+            "transit_time": 13.0,
+            "delay_prob": 0.17
+          },
+          {
+            "origin": "Colombo",
+            "destination": "Dubai",
+            "mode": "sea",
+            "cost": 1452.11,
+            "transit_time": 8.6,
+            "delay_prob": 0.14
+          }
+        ],
+        "total_cost": 4488.63,
+        "total_transit_time": 29.5,
+        "avg_delay_prob": 0.18,
+        "congestion_risk": 0.34,
+        "geopolitical_risk": 0.18,
+        "archetype": "balanced"
+      },
+      {
+        "route_id": "R007_3",
+        "legs": [
+          {
+            "origin": "Sydney",
+            "destination": "Fremantle",
+            "mode": "sea",
+            "cost": 326.74,
+            "transit_time": 10.9,
+            "delay_prob": 0.2
+          },
+          {
+            "origin": "Fremantle",
+            "destination": "Jebel Ali",
+            "mode": "sea",
+            "cost": 1204.9,
+            "transit_time": 18.5,
+            "delay_prob": 0.29
+          },
+          {
+            "origin": "Jebel Ali",
+            "destination": "Dubai",
+            "mode": "sea",
+            "cost": 1145.81,
+            "transit_time": 4.7,
+            "delay_prob": 0.23
+          }
+        ],
+        "total_cost": 2677.45,
+        "total_transit_time": 34.1,
+        "avg_delay_prob": 0.24,
+        "congestion_risk": 0.35,
+        "geopolitical_risk": 0.15,
+        "archetype": "cheap_slow"
+      },
+      {
+        "route_id": "R007_4",
+        "legs": [
+          {
+            "origin": "Sydney",
+            "destination": "Port Kelang",
+            "mode": "sea",
+            "cost": 1200.57,
+            "transit_time": 11.1,
+            "delay_prob": 0.4
+          },
+          {
+            "origin": "Port Kelang",
+            "destination": "Dubai",
+            "mode": "air",
+            "cost": 1429.65,
+            "transit_time": 9.9,
+            "delay_prob": 0.39
+          }
+        ],
+        "total_cost": 2630.22,
+        "total_transit_time": 21.0,
+        "avg_delay_prob": 0.395,
+        "congestion_risk": 0.71,
+        "geopolitical_risk": 0.83,
+        "archetype": "risky_shortcut"
+      }
+    ]
+  },
+  {
+    "shipment_id": "S008",
+    "origin": "Busan",
+    "destination": "Felixstowe",
+    "cargo_type": "auto_parts",
+    "routes": [
+      {
+        "route_id": "R008_1",
+        "legs": [
+          {
+            "origin": "Busan",
+            "destination": "Shanghai",
+            "mode": "sea",
+            "cost": 554.99,
+            "transit_time": 6.1,
+            "delay_prob": 0.24
+          },
+          {
+            "origin": "Shanghai",
+            "destination": "Singapore",
+            "mode": "sea",
+            "cost": 954.64,
+            "transit_time": 6.7,
+            "delay_prob": 0.2
+          },
+          {
+            "origin": "Singapore",
+            "destination": "Suez Canal",
+            "mode": "road",
+            "cost": 1139.14,
+            "transit_time": 7.1,
+            "delay_prob": 0.16
+          },
+          {
+            "origin": "Suez Canal",
+            "destination": "Felixstowe",
+            "mode": "sea",
+            "cost": 1033.58,
+            "transit_time": 3.9,
+            "delay_prob": 0.13
+          }
+        ],
+        "total_cost": 3682.35,
+        "total_transit_time": 23.8,
+        "avg_delay_prob": 0.182,
+        "congestion_risk": 0.23,
+        "geopolitical_risk": 0.17,
+        "archetype": "balanced"
+      },
+      {
+        "route_id": "R008_2",
+        "legs": [
+          {
+            "origin": "Busan",
+            "destination": "Yokohama",
+            "mode": "sea",
+            "cost": 254.37,
+            "transit_time": 9.1,
+            "delay_prob": 0.19
+          },
+          {
+            "origin": "Yokohama",
+            "destination": "Colombo",
+            "mode": "sea",
+            "cost": 869.54,
+            "transit_time": 14.6,
+            "delay_prob": 0.34
+          },
+          {
+            "origin": "Colombo",
+            "destination": "Piraeus",
+            "mode": "sea",
+            "cost": 385.37,
+            "transit_time": 1.0,
+            "delay_prob": 0.16
+          },
+          {
+            "origin": "Piraeus",
+            "destination": "Felixstowe",
+            "mode": "sea",
+            "cost": 763.23,
+            "transit_time": 18.5,
+            "delay_prob": 0.32
+          }
+        ],
+        "total_cost": 2272.51,
+        "total_transit_time": 43.2,
+        "avg_delay_prob": 0.253,
+        "congestion_risk": 0.31,
+        "geopolitical_risk": 0.22,
+        "archetype": "cheap_slow"
+      },
+      {
+        "route_id": "R008_3",
+        "legs": [
+          {
+            "origin": "Busan",
+            "destination": "Ningbo",
+            "mode": "sea",
+            "cost": 2754.6,
+            "transit_time": 7.2,
+            "delay_prob": 0.08
+          },
+          {
+            "origin": "Ningbo",
+            "destination": "Port Said",
+            "mode": "sea",
+            "cost": 1517.84,
+            "transit_time": 11.5,
+            "delay_prob": 0.05
+          },
+          {
+            "origin": "Port Said",
+            "destination": "Felixstowe",
+            "mode": "sea",
+            "cost": 2185.12,
+            "transit_time": 8.6,
+            "delay_prob": 0.1
+          }
+        ],
+        "total_cost": 6457.56,
+        "total_transit_time": 27.3,
+        "avg_delay_prob": 0.077,
+        "congestion_risk": 0.19,
+        "geopolitical_risk": 0.05,
+        "archetype": "premium_safe"
+      },
+      {
+        "route_id": "R008_4",
+        "legs": [
+          {
+            "origin": "Busan",
+            "destination": "Kaohsiung",
+            "mode": "sea",
+            "cost": 2204.07,
+            "transit_time": 1.2,
+            "delay_prob": 0.11
+          },
+          {
+            "origin": "Kaohsiung",
+            "destination": "Tanjung Pelepas",
+            "mode": "air",
+            "cost": 3091.79,
+            "transit_time": 2.6,
+            "delay_prob": 0.1
+          },
+          {
+            "origin": "Tanjung Pelepas",
+            "destination": "Jeddah",
+            "mode": "air",
+            "cost": 904.0,
+            "transit_time": 3.1,
+            "delay_prob": 0.06
+          },
+          {
+            "origin": "Jeddah",
+            "destination": "Felixstowe",
+            "mode": "air",
+            "cost": 2595.29,
+            "transit_time": 3.1,
+            "delay_prob": 0.05
+          }
+        ],
+        "total_cost": 8795.15,
+        "total_transit_time": 10.0,
+        "avg_delay_prob": 0.08,
+        "congestion_risk": 0.2,
+        "geopolitical_risk": 0.12,
+        "archetype": "fast_expensive"
+      }
+    ]
+  },
+  {
+    "shipment_id": "S009",
+    "origin": "Chennai",
+    "destination": "Mombasa",
+    "cargo_type": "pharmaceuticals",
+    "routes": [
+      {
+        "route_id": "R009_1",
+        "legs": [
+          {
+            "origin": "Chennai",
+            "destination": "Colombo",
+            "mode": "air",
+            "cost": 1210.92,
+            "transit_time": 15.6,
+            "delay_prob": 0.17
+          },
+          {
+            "origin": "Colombo",
+            "destination": "Mombasa",
+            "mode": "road",
+            "cost": 3623.57,
+            "transit_time": 14.0,
+            "delay_prob": 0.14
+          }
+        ],
+        "total_cost": 4834.49,
+        "total_transit_time": 29.6,
+        "avg_delay_prob": 0.155,
+        "congestion_risk": 0.36,
+        "geopolitical_risk": 0.11,
+        "archetype": "balanced"
+      },
+      {
+        "route_id": "R009_2",
+        "legs": [
+          {
+            "origin": "Chennai",
+            "destination": "Tuticorin",
+            "mode": "sea",
+            "cost": 969.76,
+            "transit_time": 0.9,
+            "delay_prob": 0.19
+          },
+          {
+            "origin": "Tuticorin",
+            "destination": "Salalah",
+            "mode": "road",
+            "cost": 1273.64,
+            "transit_time": 27.0,
+            "delay_prob": 0.22
+          },
+          {
+            "origin": "Salalah",
+            "destination": "Mombasa",
+            "mode": "sea",
+            "cost": 790.88,
+            "transit_time": 5.8,
+            "delay_prob": 0.29
+          }
+        ],
+        "total_cost": 3034.28,
+        "total_transit_time": 33.7,
+        "avg_delay_prob": 0.233,
+        "congestion_risk": 0.25,
+        "geopolitical_risk": 0.34,
+        "archetype": "cheap_slow"
+      },
+      {
+        "route_id": "R009_3",
+        "legs": [
+          {
+            "origin": "Chennai",
+            "destination": "Visakhapatnam",
+            "mode": "air",
+            "cost": 834.09,
+            "transit_time": 9.9,
+            "delay_prob": 0.42
+          },
+          {
+            "origin": "Visakhapatnam",
+            "destination": "Mombasa",
+            "mode": "sea",
+            "cost": 1294.33,
+            "transit_time": 9.3,
+            "delay_prob": 0.32
+          }
+        ],
+        "total_cost": 2128.42,
+        "total_transit_time": 19.2,
+        "avg_delay_prob": 0.37,
+        "congestion_risk": 0.66,
+        "geopolitical_risk": 0.61,
+        "archetype": "risky_shortcut"
+      },
+      {
+        "route_id": "R009_4",
+        "legs": [
+          {
+            "origin": "Chennai",
+            "destination": "Mundra",
+            "mode": "sea",
+            "cost": 2350.11,
+            "transit_time": 3.2,
+            "delay_prob": 0.08
+          },
+          {
+            "origin": "Mundra",
+            "destination": "Jebel Ali",
+            "mode": "sea",
+            "cost": 1883.48,
+            "transit_time": 6.9,
+            "delay_prob": 0.07
+          },
+          {
+            "origin": "Jebel Ali",
+            "destination": "Mombasa",
+            "mode": "air",
+            "cost": 3301.86,
+            "transit_time": 2.6,
+            "delay_prob": 0.1
+          }
+        ],
+        "total_cost": 7535.45,
+        "total_transit_time": 12.7,
+        "avg_delay_prob": 0.083,
+        "congestion_risk": 0.14,
+        "geopolitical_risk": 0.08,
+        "archetype": "fast_expensive"
+      }
+    ]
+  },
+  {
+    "shipment_id": "S010",
+    "origin": "Shenzhen",
+    "destination": "Vancouver",
+    "cargo_type": "consumer_electronics",
+    "routes": [
+      {
+        "route_id": "R010_1",
+        "legs": [
+          {
+            "origin": "Shenzhen",
+            "destination": "Busan",
+            "mode": "sea",
+            "cost": 1955.76,
+            "transit_time": 8.5,
+            "delay_prob": 0.06
+          },
+          {
+            "origin": "Busan",
+            "destination": "Vancouver",
+            "mode": "air",
+            "cost": 4581.1,
+            "transit_time": 3.1,
+            "delay_prob": 0.14
+          }
+        ],
+        "total_cost": 6536.86,
+        "total_transit_time": 11.6,
+        "avg_delay_prob": 0.1,
+        "congestion_risk": 0.25,
+        "geopolitical_risk": 0.07,
+        "archetype": "fast_expensive"
+      },
+      {
+        "route_id": "R010_2",
+        "legs": [
+          {
+            "origin": "Shenzhen",
+            "destination": "Kaohsiung",
+            "mode": "sea",
+            "cost": 812.82,
+            "transit_time": 4.4,
+            "delay_prob": 0.11
+          },
+          {
+            "origin": "Kaohsiung",
+            "destination": "Yokohama",
+            "mode": "sea",
+            "cost": 578.49,
+            "transit_time": 15.0,
+            "delay_prob": 0.19
+          },
+          {
+            "origin": "Yokohama",
+            "destination": "Vancouver",
+            "mode": "road",
+            "cost": 1639.34,
+            "transit_time": 2.0,
+            "delay_prob": 0.12
+          }
+        ],
+        "total_cost": 3030.65,
+        "total_transit_time": 21.4,
+        "avg_delay_prob": 0.14,
+        "congestion_risk": 0.39,
+        "geopolitical_risk": 0.11,
+        "archetype": "balanced"
+      },
+      {
+        "route_id": "R010_3",
+        "legs": [
+          {
+            "origin": "Shenzhen",
+            "destination": "Hong Kong",
+            "mode": "road",
+            "cost": 882.86,
+            "transit_time": 17.0,
+            "delay_prob": 0.23
+          },
+          {
+            "origin": "Hong Kong",
+            "destination": "Vancouver",
+            "mode": "sea",
+            "cost": 1264.61,
+            "transit_time": 21.3,
+            "delay_prob": 0.21
+          }
+        ],
+        "total_cost": 2147.47,
+        "total_transit_time": 38.3,
+        "avg_delay_prob": 0.22,
+        "congestion_risk": 0.36,
+        "geopolitical_risk": 0.24,
+        "archetype": "cheap_slow"
+      },
+      {
+        "route_id": "R010_4",
+        "legs": [
+          {
+            "origin": "Shenzhen",
+            "destination": "Xiamen",
+            "mode": "sea",
+            "cost": 210.18,
+            "transit_time": 13.3,
+            "delay_prob": 0.18
+          },
+          {
+            "origin": "Xiamen",
+            "destination": "Shanghai",
+            "mode": "sea",
+            "cost": 1615.52,
+            "transit_time": 4.1,
+            "delay_prob": 0.16
+          },
+          {
+            "origin": "Shanghai",
+            "destination": "Vancouver",
+            "mode": "sea",
+            "cost": 1324.88,
+            "transit_time": 12.1,
+            "delay_prob": 0.17
+          }
+        ],
+        "total_cost": 3150.58,
+        "total_transit_time": 29.5,
+        "avg_delay_prob": 0.17,
+        "congestion_risk": 0.22,
+        "geopolitical_risk": 0.14,
+        "archetype": "balanced"
+      }
+    ]
+  },
+  {
+    "shipment_id": "S011",
+    "origin": "Shanghai",
+    "destination": "Rotterdam",
+    "cargo_type": "electronics",
+    "routes": [
+      {
+        "route_id": "R011_1",
+        "legs": [
+          {
+            "origin": "Shanghai",
+            "destination": "Singapore",
+            "mode": "sea",
+            "cost": 1104.32,
+            "transit_time": 3.2,
+            "delay_prob": 0.21
+          },
+          {
+            "origin": "Singapore",
+            "destination": "Suez Canal",
+            "mode": "sea",
+            "cost": 1548.99,
+            "transit_time": 7.5,
+            "delay_prob": 0.14
+          },
+          {
+            "origin": "Suez Canal",
+            "destination": "Rotterdam",
+            "mode": "sea",
+            "cost": 1409.54,
+            "transit_time": 13.8,
+            "delay_prob": 0.2
+          }
+        ],
+        "total_cost": 4062.85,
+        "total_transit_time": 24.5,
+        "avg_delay_prob": 0.183,
+        "congestion_risk": 0.39,
+        "geopolitical_risk": 0.18,
+        "archetype": "balanced"
+      },
+      {
+        "route_id": "R011_2",
+        "legs": [
+          {
+            "origin": "Shanghai",
+            "destination": "Busan",
+            "mode": "sea",
+            "cost": 125.04,
+            "transit_time": 6.0,
+            "delay_prob": 0.32
+          },
+          {
+            "origin": "Busan",
+            "destination": "Suez Canal",
+            "mode": "rail",
+            "cost": 1355.2,
+            "transit_time": 2.2,
+            "delay_prob": 0.34
+          },
+          {
+            "origin": "Suez Canal",
+            "destination": "Rotterdam",
+            "mode": "sea",
+            "cost": 1011.07,
+            "transit_time": 23.0,
+            "delay_prob": 0.28
+          }
+        ],
+        "total_cost": 2491.31,
+        "total_transit_time": 31.2,
+        "avg_delay_prob": 0.313,
+        "congestion_risk": 0.26,
+        "geopolitical_risk": 0.29,
+        "archetype": "cheap_slow"
+      },
+      {
+        "route_id": "R011_3",
+        "legs": [
+          {
+            "origin": "Shanghai",
+            "destination": "Hong Kong",
+            "mode": "sea",
+            "cost": 1338.38,
+            "transit_time": 20.7,
+            "delay_prob": 0.22
+          },
+          {
+            "origin": "Hong Kong",
+            "destination": "Cape of Good Hope",
+            "mode": "road",
+            "cost": 265.16,
+            "transit_time": 16.1,
+            "delay_prob": 0.28
+          },
+          {
+            "origin": "Cape of Good Hope",
+            "destination": "Rotterdam",
+            "mode": "sea",
+            "cost": 855.16,
+            "transit_time": 3.0,
+            "delay_prob": 0.22
+          }
+        ],
+        "total_cost": 2458.7,
+        "total_transit_time": 39.8,
+        "avg_delay_prob": 0.24,
+        "congestion_risk": 0.32,
+        "geopolitical_risk": 0.34,
+        "archetype": "cheap_slow"
+      },
+      {
+        "route_id": "R011_4",
+        "legs": [
+          {
+            "origin": "Shanghai",
+            "destination": "Colombo",
+            "mode": "air",
+            "cost": 3474.82,
+            "transit_time": 6.9,
+            "delay_prob": 0.15
+          },
+          {
+            "origin": "Colombo",
+            "destination": "Piraeus",
+            "mode": "air",
+            "cost": 2402.88,
+            "transit_time": 2.9,
+            "delay_prob": 0.1
+          },
+          {
+            "origin": "Piraeus",
+            "destination": "Rotterdam",
+            "mode": "air",
+            "cost": 2469.78,
+            "transit_time": 3.7,
+            "delay_prob": 0.07
+          }
+        ],
+        "total_cost": 8347.48,
+        "total_transit_time": 13.5,
+        "avg_delay_prob": 0.107,
+        "congestion_risk": 0.25,
+        "geopolitical_risk": 0.14,
+        "archetype": "fast_expensive"
+      }
+    ]
+  },
+  {
+    "shipment_id": "S012",
+    "origin": "Mumbai",
+    "destination": "New York",
+    "cargo_type": "textiles",
+    "routes": [
+      {
+        "route_id": "R012_1",
+        "legs": [
+          {
+            "origin": "Mumbai",
+            "destination": "Colombo",
+            "mode": "sea",
+            "cost": 858.79,
+            "transit_time": 11.4,
+            "delay_prob": 0.18
+          },
+          {
+            "origin": "Colombo",
+            "destination": "Suez Canal",
+            "mode": "rail",
+            "cost": 1368.7,
+            "transit_time": 4.5,
+            "delay_prob": 0.25
+          },
+          {
+            "origin": "Suez Canal",
+            "destination": "Algeciras",
+            "mode": "sea",
+            "cost": 238.02,
+            "transit_time": 3.0,
+            "delay_prob": 0.17
+          },
+          {
+            "origin": "Algeciras",
+            "destination": "New York",
+            "mode": "sea",
+            "cost": 1907.55,
+            "transit_time": 10.3,
+            "delay_prob": 0.22
+          }
+        ],
+        "total_cost": 4373.06,
+        "total_transit_time": 29.2,
+        "avg_delay_prob": 0.205,
+        "congestion_risk": 0.33,
+        "geopolitical_risk": 0.18,
+        "archetype": "balanced"
+      },
+      {
+        "route_id": "R012_2",
+        "legs": [
+          {
+            "origin": "Mumbai",
+            "destination": "Jebel Ali",
+            "mode": "road",
+            "cost": 3565.39,
+            "transit_time": 3.5,
+            "delay_prob": 0.14
+          },
+          {
+            "origin": "Jebel Ali",
+            "destination": "Gibraltar",
+            "mode": "air",
+            "cost": 886.51,
+            "transit_time": 8.3,
+            "delay_prob": 0.08
+          },
+          {
+            "origin": "Gibraltar",
+            "destination": "New York",
+            "mode": "rail",
+            "cost": 2005.09,
+            "transit_time": 4.6,
+            "delay_prob": 0.09
+          }
+        ],
+        "total_cost": 6456.99,
+        "total_transit_time": 16.4,
+        "avg_delay_prob": 0.103,
+        "congestion_risk": 0.2,
+        "geopolitical_risk": 0.17,
+        "archetype": "fast_expensive"
+      },
+      {
+        "route_id": "R012_3",
+        "legs": [
+          {
+            "origin": "Mumbai",
+            "destination": "Singapore",
+            "mode": "sea",
+            "cost": 621.01,
+            "transit_time": 5.0,
+            "delay_prob": 0.26
+          },
+          {
+            "origin": "Singapore",
+            "destination": "Cape of Good Hope",
+            "mode": "sea",
+            "cost": 1056.89,
+            "transit_time": 18.0,
+            "delay_prob": 0.24
+          },
+          {
+            "origin": "Cape of Good Hope",
+            "destination": "New York",
+            "mode": "sea",
+            "cost": 518.07,
+            "transit_time": 11.5,
+            "delay_prob": 0.19
+          }
+        ],
+        "total_cost": 2195.97,
+        "total_transit_time": 34.5,
+        "avg_delay_prob": 0.23,
+        "congestion_risk": 0.39,
+        "geopolitical_risk": 0.16,
+        "archetype": "cheap_slow"
+      }
+    ]
+  },
+  {
+    "shipment_id": "S013",
+    "origin": "Sao Paulo",
+    "destination": "Hamburg",
+    "cargo_type": "agricultural",
+    "routes": [
+      {
+        "route_id": "R013_1",
+        "legs": [
+          {
+            "origin": "Sao Paulo",
+            "destination": "Santos",
+            "mode": "sea",
+            "cost": 575.31,
+            "transit_time": 27.3,
+            "delay_prob": 0.25
+          },
+          {
+            "origin": "Santos",
+            "destination": "Las Palmas",
+            "mode": "road",
+            "cost": 988.99,
+            "transit_time": 13.8,
+            "delay_prob": 0.32
+          },
+          {
+            "origin": "Las Palmas",
+            "destination": "Hamburg",
+            "mode": "sea",
+            "cost": 1223.02,
+            "transit_time": 1.0,
+            "delay_prob": 0.24
+          }
+        ],
+        "total_cost": 2787.32,
+        "total_transit_time": 42.1,
+        "avg_delay_prob": 0.27,
+        "congestion_risk": 0.36,
+        "geopolitical_risk": 0.28,
+        "archetype": "cheap_slow"
+      },
+      {
+        "route_id": "R013_2",
+        "legs": [
+          {
+            "origin": "Sao Paulo",
+            "destination": "Buenos Aires",
+            "mode": "road",
+            "cost": 671.97,
+            "transit_time": 2.9,
+            "delay_prob": 0.14
+          },
+          {
+            "origin": "Buenos Aires",
+            "destination": "Dakar",
+            "mode": "air",
+            "cost": 2043.8,
+            "transit_time": 6.0,
+            "delay_prob": 0.14
+          },
+          {
+            "origin": "Dakar",
+            "destination": "Hamburg",
+            "mode": "air",
+            "cost": 4219.16,
+            "transit_time": 5.6,
+            "delay_prob": 0.08
+          }
+        ],
+        "total_cost": 6934.93,
+        "total_transit_time": 14.5,
+        "avg_delay_prob": 0.12,
+        "congestion_risk": 0.25,
+        "geopolitical_risk": 0.18,
+        "archetype": "fast_expensive"
+      },
+      {
+        "route_id": "R013_3",
+        "legs": [
+          {
+            "origin": "Sao Paulo",
+            "destination": "Itajai",
+            "mode": "road",
+            "cost": 458.05,
+            "transit_time": 18.1,
+            "delay_prob": 0.28
+          },
+          {
+            "origin": "Itajai",
+            "destination": "Lisbon",
+            "mode": "sea",
+            "cost": 668.35,
+            "transit_time": 10.5,
+            "delay_prob": 0.24
+          },
+          {
+            "origin": "Lisbon",
+            "destination": "Hamburg",
+            "mode": "sea",
+            "cost": 723.86,
+            "transit_time": 2.4,
+            "delay_prob": 0.33
+          }
+        ],
+        "total_cost": 1850.26,
+        "total_transit_time": 31.0,
+        "avg_delay_prob": 0.283,
+        "congestion_risk": 0.45,
+        "geopolitical_risk": 0.17,
+        "archetype": "cheap_slow"
+      },
+      {
+        "route_id": "R013_4",
+        "legs": [
+          {
+            "origin": "Sao Paulo",
+            "destination": "Paranagua",
+            "mode": "sea",
+            "cost": 1106.71,
+            "transit_time": 3.0,
+            "delay_prob": 0.19
+          },
+          {
+            "origin": "Paranagua",
+            "destination": "Tanger Med",
+            "mode": "sea",
+            "cost": 1179.14,
+            "transit_time": 1.4,
+            "delay_prob": 0.24
+          },
+          {
+            "origin": "Tanger Med",
+            "destination": "Hamburg",
+            "mode": "sea",
+            "cost": 1651.25,
+            "transit_time": 15.4,
+            "delay_prob": 0.17
+          }
+        ],
+        "total_cost": 3937.1,
+        "total_transit_time": 19.8,
+        "avg_delay_prob": 0.2,
+        "congestion_risk": 0.21,
+        "geopolitical_risk": 0.1,
+        "archetype": "balanced"
+      }
+    ]
+  },
+  {
+    "shipment_id": "S014",
+    "origin": "Los Angeles",
+    "destination": "Tokyo",
+    "cargo_type": "machinery",
+    "routes": [
+      {
+        "route_id": "R014_1",
+        "legs": [
+          {
+            "origin": "Los Angeles",
+            "destination": "Honolulu",
+            "mode": "rail",
+            "cost": 1272.13,
+            "transit_time": 18.0,
+            "delay_prob": 0.15
+          },
+          {
+            "origin": "Honolulu",
+            "destination": "Tokyo",
+            "mode": "sea",
+            "cost": 4090.96,
+            "transit_time": 11.9,
+            "delay_prob": 0.23
+          }
+        ],
+        "total_cost": 5363.09,
+        "total_transit_time": 29.9,
+        "avg_delay_prob": 0.19,
+        "congestion_risk": 0.25,
+        "geopolitical_risk": 0.15,
+        "archetype": "balanced"
+      },
+      {
+        "route_id": "R014_2",
+        "legs": [
+          {
+            "origin": "Los Angeles",
+            "destination": "Vancouver",
+            "mode": "rail",
+            "cost": 65.75,
+            "transit_time": 0.5,
+            "delay_prob": 0.25
+          },
+          {
+            "origin": "Vancouver",
+            "destination": "Busan",
+            "mode": "road",
+            "cost": 2487.67,
+            "transit_time": 13.8,
+            "delay_prob": 0.21
+          },
+          {
+            "origin": "Busan",
+            "destination": "Tokyo",
+            "mode": "air",
+            "cost": 1186.25,
+            "transit_time": 12.4,
+            "delay_prob": 0.24
+          }
+        ],
+        "total_cost": 3739.67,
+        "total_transit_time": 26.7,
+        "avg_delay_prob": 0.233,
+        "congestion_risk": 0.21,
+        "geopolitical_risk": 0.22,
+        "archetype": "balanced"
+      },
+      {
+        "route_id": "R014_3",
+        "legs": [
+          {
+            "origin": "Los Angeles",
+            "destination": "Long Beach",
+            "mode": "sea",
+            "cost": 297.67,
+            "transit_time": 24.4,
+            "delay_prob": 0.28
+          },
+          {
+            "origin": "Long Beach",
+            "destination": "Yokohama",
+            "mode": "sea",
+            "cost": 897.41,
+            "transit_time": 4.9,
+            "delay_prob": 0.31
+          },
+          {
+            "origin": "Yokohama",
+            "destination": "Tokyo",
+            "mode": "sea",
+            "cost": 911.53,
+            "transit_time": 3.5,
+            "delay_prob": 0.22
+          }
+        ],
+        "total_cost": 2106.61,
+        "total_transit_time": 32.8,
+        "avg_delay_prob": 0.27,
+        "congestion_risk": 0.48,
+        "geopolitical_risk": 0.18,
+        "archetype": "cheap_slow"
+      },
+      {
+        "route_id": "R014_4",
+        "legs": [
+          {
+            "origin": "Los Angeles",
+            "destination": "Seattle",
+            "mode": "rail",
+            "cost": 2695.94,
+            "transit_time": 5.4,
+            "delay_prob": 0.14
+          },
+          {
+            "origin": "Seattle",
+            "destination": "Kobe",
+            "mode": "sea",
+            "cost": 3004.26,
+            "transit_time": 2.9,
+            "delay_prob": 0.15
+          },
+          {
+            "origin": "Kobe",
+            "destination": "Tokyo",
+            "mode": "road",
+            "cost": 1254.06,
+            "transit_time": 1.8,
+            "delay_prob": 0.14
+          }
+        ],
+        "total_cost": 6954.26,
+        "total_transit_time": 10.1,
+        "avg_delay_prob": 0.143,
+        "congestion_risk": 0.19,
+        "geopolitical_risk": 0.06,
+        "archetype": "fast_expensive"
+      }
+    ]
+  },
+  {
+    "shipment_id": "S015",
+    "origin": "Dubai",
+    "destination": "London",
+    "cargo_type": "luxury_goods",
+    "routes": [
+      {
+        "route_id": "R015_1",
+        "legs": [
+          {
+            "origin": "Dubai",
+            "destination": "Jebel Ali",
+            "mode": "rail",
+            "cost": 675.9,
+            "transit_time": 8.0,
+            "delay_prob": 0.31
+          },
+          {
+            "origin": "Jebel Ali",
+            "destination": "Piraeus",
+            "mode": "sea",
+            "cost": 1461.06,
+            "transit_time": 11.9,
+            "delay_prob": 0.17
+          },
+          {
+            "origin": "Piraeus",
+            "destination": "Felixstowe",
+            "mode": "road",
+            "cost": 25.72,
+            "transit_time": 11.9,
+            "delay_prob": 0.16
+          },
+          {
+            "origin": "Felixstowe",
+            "destination": "London",
+            "mode": "road",
+            "cost": 991.5,
+            "transit_time": 10.3,
+            "delay_prob": 0.26
+          }
+        ],
+        "total_cost": 3154.18,
+        "total_transit_time": 42.1,
+        "avg_delay_prob": 0.225,
+        "congestion_risk": 0.31,
+        "geopolitical_risk": 0.12,
+        "archetype": "cheap_slow"
+      },
+      {
+        "route_id": "R015_2",
+        "legs": [
+          {
+            "origin": "Dubai",
+            "destination": "Salalah",
+            "mode": "air",
+            "cost": 1410.17,
+            "transit_time": 2.9,
+            "delay_prob": 0.06
+          },
+          {
+            "origin": "Salalah",
+            "destination": "Algeciras",
+            "mode": "air",
+            "cost": 1905.31,
+            "transit_time": 4.7,
+            "delay_prob": 0.12
+          },
+          {
+            "origin": "Algeciras",
+            "destination": "Southampton",
+            "mode": "air",
+            "cost": 652.27,
+            "transit_time": 0.9,
+            "delay_prob": 0.14
+          },
+          {
+            "origin": "Southampton",
+            "destination": "London",
+            "mode": "sea",
+            "cost": 4415.73,
+            "transit_time": 8.5,
+            "delay_prob": 0.12
+          }
+        ],
+        "total_cost": 8383.48,
+        "total_transit_time": 17.0,
+        "avg_delay_prob": 0.11,
+        "congestion_risk": 0.18,
+        "geopolitical_risk": 0.06,
+        "archetype": "fast_expensive"
+      },
+      {
+        "route_id": "R015_3",
+        "legs": [
+          {
+            "origin": "Dubai",
+            "destination": "Jeddah",
+            "mode": "sea",
+            "cost": 2966.29,
+            "transit_time": 4.5,
+            "delay_prob": 0.11
+          },
+          {
+            "origin": "Jeddah",
+            "destination": "Genoa",
+            "mode": "rail",
+            "cost": 101.99,
+            "transit_time": 9.7,
+            "delay_prob": 0.18
+          },
+          {
+            "origin": "Genoa",
+            "destination": "London",
+            "mode": "sea",
+            "cost": 1155.09,
+            "transit_time": 8.7,
+            "delay_prob": 0.15
+          }
+        ],
+        "total_cost": 4223.37,
+        "total_transit_time": 22.9,
+        "avg_delay_prob": 0.147,
+        "congestion_risk": 0.2,
+        "geopolitical_risk": 0.12,
+        "archetype": "balanced"
+      }
+    ]
+  },
+  {
+    "shipment_id": "S016",
+    "origin": "Ho Chi Minh City",
+    "destination": "Los Angeles",
+    "cargo_type": "garments",
+    "routes": [
+      {
+        "route_id": "R016_1",
+        "legs": [
+          {
+            "origin": "Ho Chi Minh City",
+            "destination": "Singapore",
+            "mode": "sea",
+            "cost": 933.82,
+            "transit_time": 14.7,
+            "delay_prob": 0.31
+          },
+          {
+            "origin": "Singapore",
+            "destination": "Busan",
+            "mode": "sea",
+            "cost": 743.2,
+            "transit_time": 9.8,
+            "delay_prob": 0.3
+          },
+          {
+            "origin": "Busan",
+            "destination": "Los Angeles",
+            "mode": "sea",
+            "cost": 193.79,
+            "transit_time": 10.4,
+            "delay_prob": 0.27
+          }
+        ],
+        "total_cost": 1870.81,
+        "total_transit_time": 34.9,
+        "avg_delay_prob": 0.293,
+        "congestion_risk": 0.5,
+        "geopolitical_risk": 0.35,
+        "archetype": "cheap_slow"
+      },
+      {
+        "route_id": "R016_2",
+        "legs": [
+          {
+            "origin": "Ho Chi Minh City",
+            "destination": "Hong Kong",
+            "mode": "sea",
+            "cost": 253.57,
+            "transit_time": 8.7,
+            "delay_prob": 0.15
+          },
+          {
+            "origin": "Hong Kong",
+            "destination": "Yokohama",
+            "mode": "sea",
+            "cost": 1998.69,
+            "transit_time": 19.1,
+            "delay_prob": 0.18
+          },
+          {
+            "origin": "Yokohama",
+            "destination": "Los Angeles",
+            "mode": "sea",
+            "cost": 304.04,
+            "transit_time": 14.2,
+            "delay_prob": 0.17
+          }
+        ],
+        "total_cost": 2556.3,
+        "total_transit_time": 42.0,
+        "avg_delay_prob": 0.167,
+        "congestion_risk": 0.36,
+        "geopolitical_risk": 0.19,
+        "archetype": "cheap_slow"
+      },
+      {
+        "route_id": "R016_3",
+        "legs": [
+          {
+            "origin": "Ho Chi Minh City",
+            "destination": "Cai Mep",
+            "mode": "sea",
+            "cost": 635.25,
+            "transit_time": 11.4,
+            "delay_prob": 0.2
+          },
+          {
+            "origin": "Cai Mep",
+            "destination": "Kaohsiung",
+            "mode": "road",
+            "cost": 1763.7,
+            "transit_time": 8.3,
+            "delay_prob": 0.25
+          },
+          {
+            "origin": "Kaohsiung",
+            "destination": "Los Angeles",
+            "mode": "sea",
+            "cost": 2085.22,
+            "transit_time": 3.8,
+            "delay_prob": 0.16
+          }
+        ],
+        "total_cost": 4484.17,
+        "total_transit_time": 23.5,
+        "avg_delay_prob": 0.203,
+        "congestion_risk": 0.33,
+        "geopolitical_risk": 0.17,
+        "archetype": "balanced"
+      },
+      {
+        "route_id": "R016_4",
+        "legs": [
+          {
+            "origin": "Ho Chi Minh City",
+            "destination": "Laem Chabang",
+            "mode": "sea",
+            "cost": 1427.06,
+            "transit_time": 3.9,
+            "delay_prob": 0.11
+          },
+          {
+            "origin": "Laem Chabang",
+            "destination": "Shanghai",
+            "mode": "air",
+            "cost": 1214.04,
+            "transit_time": 4.8,
+            "delay_prob": 0.1
+          },
+          {
+            "origin": "Shanghai",
+            "destination": "Los Angeles",
+            "mode": "sea",
+            "cost": 6006.32,
+            "transit_time": 2.5,
+            "delay_prob": 0.13
+          }
+        ],
+        "total_cost": 8647.42,
+        "total_transit_time": 11.2,
+        "avg_delay_prob": 0.113,
+        "congestion_risk": 0.23,
+        "geopolitical_risk": 0.18,
+        "archetype": "fast_expensive"
+      }
+    ]
+  },
+  {
+    "shipment_id": "S017",
+    "origin": "Sydney",
+    "destination": "Dubai",
+    "cargo_type": "raw_materials",
+    "routes": [
+      {
+        "route_id": "R017_1",
+        "legs": [
+          {
+            "origin": "Sydney",
+            "destination": "Melbourne",
+            "mode": "sea",
+            "cost": 1593.34,
+            "transit_time": 4.8,
+            "delay_prob": 0.24
+          },
+          {
+            "origin": "Melbourne",
+            "destination": "Singapore",
+            "mode": "sea",
+            "cost": 682.55,
+            "transit_time": 18.1,
+            "delay_prob": 0.17
+          },
+          {
+            "origin": "Singapore",
+            "destination": "Dubai",
+            "mode": "sea",
+            "cost": 682.5,
+            "transit_time": 13.0,
+            "delay_prob": 0.3
+          }
+        ],
+        "total_cost": 2958.39,
+        "total_transit_time": 35.9,
+        "avg_delay_prob": 0.237,
+        "congestion_risk": 0.28,
+        "geopolitical_risk": 0.11,
+        "archetype": "cheap_slow"
+      },
+      {
+        "route_id": "R017_2",
+        "legs": [
+          {
+            "origin": "Sydney",
+            "destination": "Brisbane",
+            "mode": "sea",
+            "cost": 1848.32,
+            "transit_time": 10.2,
+            "delay_prob": 0.11
+          },
+          {
+            "origin": "Brisbane",
+            "destination": "Colombo",
+            "mode": "sea",
+            "cost": 1133.27,
+            "transit_time": 4.6,
+            "delay_prob": 0.15
+          },
+          {
+            "origin": "Colombo",
+            "destination": "Dubai",
+            "mode": "sea",
+            "cost": 2409.97,
+            "transit_time": 9.9,
+            "delay_prob": 0.18
+          }
+        ],
+        "total_cost": 5391.56,
+        "total_transit_time": 24.7,
+        "avg_delay_prob": 0.147,
+        "congestion_risk": 0.27,
+        "geopolitical_risk": 0.23,
+        "archetype": "balanced"
+      },
+      {
+        "route_id": "R017_3",
+        "legs": [
+          {
+            "origin": "Sydney",
+            "destination": "Fremantle",
+            "mode": "sea",
+            "cost": 468.2,
+            "transit_time": 4.3,
+            "delay_prob": 0.46
+          },
+          {
+            "origin": "Fremantle",
+            "destination": "Jebel Ali",
+            "mode": "sea",
+            "cost": 1135.28,
+            "transit_time": 5.6,
+            "delay_prob": 0.44
+          },
+          {
+            "origin": "Jebel Ali",
+            "destination": "Dubai",
+            "mode": "sea",
+            "cost": 921.69,
+            "transit_time": 7.7,
+            "delay_prob": 0.46
+          }
+        ],
+        "total_cost": 2525.17,
+        "total_transit_time": 17.6,
+        "avg_delay_prob": 0.453,
+        "congestion_risk": 0.46,
+        "geopolitical_risk": 0.6,
+        "archetype": "risky_shortcut"
+      },
+      {
+        "route_id": "R017_4",
+        "legs": [
+          {
+            "origin": "Sydney",
+            "destination": "Port Kelang",
+            "mode": "air",
+            "cost": 5385.34,
+            "transit_time": 3.1,
+            "delay_prob": 0.06
+          },
+          {
+            "origin": "Port Kelang",
+            "destination": "Dubai",
+            "mode": "sea",
+            "cost": 2783.09,
+            "transit_time": 14.1,
+            "delay_prob": 0.15
+          }
+        ],
+        "total_cost": 8168.43,
+        "total_transit_time": 17.2,
+        "avg_delay_prob": 0.105,
+        "congestion_risk": 0.21,
+        "geopolitical_risk": 0.11,
+        "archetype": "fast_expensive"
+      },
+      {
+        "route_id": "R017_5",
+        "legs": [
+          {
+            "origin": "Sydney",
+            "destination": "Melbourne",
+            "mode": "sea",
+            "cost": 1400.26,
+            "transit_time": 3.5,
+            "delay_prob": 0.13
+          },
+          {
+            "origin": "Melbourne",
+            "destination": "Singapore",
+            "mode": "air",
+            "cost": 1457.53,
+            "transit_time": 5.2,
+            "delay_prob": 0.06
+          },
+          {
+            "origin": "Singapore",
+            "destination": "Dubai",
+            "mode": "air",
+            "cost": 4229.97,
+            "transit_time": 0.9,
+            "delay_prob": 0.09
+          }
+        ],
+        "total_cost": 7087.76,
+        "total_transit_time": 9.6,
+        "avg_delay_prob": 0.093,
+        "congestion_risk": 0.18,
+        "geopolitical_risk": 0.08,
+        "archetype": "fast_expensive"
+      }
+    ]
+  },
+  {
+    "shipment_id": "S018",
+    "origin": "Busan",
+    "destination": "Felixstowe",
+    "cargo_type": "auto_parts",
+    "routes": [
+      {
+        "route_id": "R018_1",
+        "legs": [
+          {
+            "origin": "Busan",
+            "destination": "Shanghai",
+            "mode": "sea",
+            "cost": 650.23,
+            "transit_time": 7.4,
+            "delay_prob": 0.12
+          },
+          {
+            "origin": "Shanghai",
+            "destination": "Singapore",
+            "mode": "sea",
+            "cost": 2902.8,
+            "transit_time": 6.0,
+            "delay_prob": 0.16
+          },
+          {
+            "origin": "Singapore",
+            "destination": "Suez Canal",
+            "mode": "sea",
+            "cost": 161.53,
+            "transit_time": 6.0,
+            "delay_prob": 0.18
+          },
+          {
+            "origin": "Suez Canal",
+            "destination": "Felixstowe",
+            "mode": "sea",
+            "cost": 602.77,
+            "transit_time": 2.3,
+            "delay_prob": 0.18
+          }
+        ],
+        "total_cost": 4317.33,
+        "total_transit_time": 21.7,
+        "avg_delay_prob": 0.16,
+        "congestion_risk": 0.24,
+        "geopolitical_risk": 0.16,
+        "archetype": "balanced"
+      },
+      {
+        "route_id": "R018_2",
+        "legs": [
+          {
+            "origin": "Busan",
+            "destination": "Yokohama",
+            "mode": "sea",
+            "cost": 1743.92,
+            "transit_time": 5.4,
+            "delay_prob": 0.24
+          },
+          {
+            "origin": "Yokohama",
+            "destination": "Colombo",
+            "mode": "sea",
+            "cost": 295.35,
+            "transit_time": 8.6,
+            "delay_prob": 0.24
+          },
+          {
+            "origin": "Colombo",
+            "destination": "Piraeus",
+            "mode": "sea",
+            "cost": 1187.49,
+            "transit_time": 3.9,
+            "delay_prob": 0.2
+          },
+          {
+            "origin": "Piraeus",
+            "destination": "Felixstowe",
+            "mode": "sea",
+            "cost": 1628.34,
+            "transit_time": 5.4,
+            "delay_prob": 0.17
+          }
+        ],
+        "total_cost": 4855.1,
+        "total_transit_time": 23.3,
+        "avg_delay_prob": 0.212,
+        "congestion_risk": 0.26,
+        "geopolitical_risk": 0.16,
+        "archetype": "balanced"
+      },
+      {
+        "route_id": "R018_3",
+        "legs": [
+          {
+            "origin": "Busan",
+            "destination": "Ningbo",
+            "mode": "air",
+            "cost": 2466.21,
+            "transit_time": 1.0,
+            "delay_prob": 0.07
+          },
+          {
+            "origin": "Ningbo",
+            "destination": "Port Said",
+            "mode": "rail",
+            "cost": 732.69,
+            "transit_time": 8.5,
+            "delay_prob": 0.09
+          },
+          {
+            "origin": "Port Said",
+            "destination": "Felixstowe",
+            "mode": "sea",
+            "cost": 2576.37,
+            "transit_time": 7.1,
+            "delay_prob": 0.11
+          }
+        ],
+        "total_cost": 5775.27,
+        "total_transit_time": 16.6,
+        "avg_delay_prob": 0.09,
+        "congestion_risk": 0.12,
+        "geopolitical_risk": 0.09,
+        "archetype": "fast_expensive"
+      },
+      {
+        "route_id": "R018_4",
+        "legs": [
+          {
+            "origin": "Busan",
+            "destination": "Kaohsiung",
+            "mode": "sea",
+            "cost": 642.52,
+            "transit_time": 6.5,
+            "delay_prob": 0.33
+          },
+          {
+            "origin": "Kaohsiung",
+            "destination": "Tanjung Pelepas",
+            "mode": "sea",
+            "cost": 63.78,
+            "transit_time": 8.0,
+            "delay_prob": 0.35
+          },
+          {
+            "origin": "Tanjung Pelepas",
+            "destination": "Jeddah",
+            "mode": "sea",
+            "cost": 805.14,
+            "transit_time": 8.2,
+            "delay_prob": 0.34
+          },
+          {
+            "origin": "Jeddah",
+            "destination": "Felixstowe",
+            "mode": "sea",
+            "cost": 531.47,
+            "transit_time": 9.6,
+            "delay_prob": 0.24
+          }
+        ],
+        "total_cost": 2042.91,
+        "total_transit_time": 32.3,
+        "avg_delay_prob": 0.315,
+        "congestion_risk": 0.41,
+        "geopolitical_risk": 0.3,
+        "archetype": "cheap_slow"
+      },
+      {
+        "route_id": "R018_5",
+        "legs": [
+          {
+            "origin": "Busan",
+            "destination": "Shanghai",
+            "mode": "sea",
+            "cost": 206.92,
+            "transit_time": 5.1,
+            "delay_prob": 0.27
+          },
+          {
+            "origin": "Shanghai",
+            "destination": "Singapore",
+            "mode": "rail",
+            "cost": 1287.79,
+            "transit_time": 11.4,
+            "delay_prob": 0.27
+          },
+          {
+            "origin": "Singapore",
+            "destination": "Suez Canal",
+            "mode": "sea",
+            "cost": 104.89,
+            "transit_time": 17.2,
+            "delay_prob": 0.3
+          },
+          {
+            "origin": "Suez Canal",
+            "destination": "Felixstowe",
+            "mode": "sea",
+            "cost": 1028.4,
+            "transit_time": 1.6,
+            "delay_prob": 0.33
+          }
+        ],
+        "total_cost": 2628.0,
+        "total_transit_time": 35.3,
+        "avg_delay_prob": 0.293,
+        "congestion_risk": 0.3,
+        "geopolitical_risk": 0.25,
+        "archetype": "cheap_slow"
+      }
+    ]
+  },
+  {
+    "shipment_id": "S019",
+    "origin": "Chennai",
+    "destination": "Mombasa",
+    "cargo_type": "pharmaceuticals",
+    "routes": [
+      {
+        "route_id": "R019_1",
+        "legs": [
+          {
+            "origin": "Chennai",
+            "destination": "Colombo",
+            "mode": "sea",
+            "cost": 1540.08,
+            "transit_time": 9.2,
+            "delay_prob": 0.12
+          },
+          {
+            "origin": "Colombo",
+            "destination": "Mombasa",
+            "mode": "sea",
+            "cost": 2721.29,
+            "transit_time": 10.9,
+            "delay_prob": 0.14
+          }
+        ],
+        "total_cost": 4261.37,
+        "total_transit_time": 20.1,
+        "avg_delay_prob": 0.13,
+        "congestion_risk": 0.23,
+        "geopolitical_risk": 0.19,
+        "archetype": "balanced"
+      },
+      {
+        "route_id": "R019_2",
+        "legs": [
+          {
+            "origin": "Chennai",
+            "destination": "Tuticorin",
+            "mode": "road",
+            "cost": 228.27,
+            "transit_time": 6.8,
+            "delay_prob": 0.33
+          },
+          {
+            "origin": "Tuticorin",
+            "destination": "Salalah",
+            "mode": "sea",
+            "cost": 327.29,
+            "transit_time": 17.3,
+            "delay_prob": 0.22
+          },
+          {
+            "origin": "Salalah",
+            "destination": "Mombasa",
+            "mode": "sea",
+            "cost": 2349.36,
+            "transit_time": 15.7,
+            "delay_prob": 0.18
+          }
+        ],
+        "total_cost": 2904.92,
+        "total_transit_time": 39.8,
+        "avg_delay_prob": 0.243,
+        "congestion_risk": 0.49,
+        "geopolitical_risk": 0.27,
+        "archetype": "cheap_slow"
+      },
+      {
+        "route_id": "R019_3",
+        "legs": [
+          {
+            "origin": "Chennai",
+            "destination": "Visakhapatnam",
+            "mode": "air",
+            "cost": 5166.63,
+            "transit_time": 4.5,
+            "delay_prob": 0.13
+          },
+          {
+            "origin": "Visakhapatnam",
+            "destination": "Mombasa",
+            "mode": "air",
+            "cost": 1705.22,
+            "transit_time": 9.5,
+            "delay_prob": 0.13
+          }
+        ],
+        "total_cost": 6871.85,
+        "total_transit_time": 14.0,
+        "avg_delay_prob": 0.13,
+        "congestion_risk": 0.24,
+        "geopolitical_risk": 0.13,
+        "archetype": "fast_expensive"
+      },
+      {
+        "route_id": "R019_4",
+        "legs": [
+          {
+            "origin": "Chennai",
+            "destination": "Mundra",
+            "mode": "sea",
+            "cost": 1081.63,
+            "transit_time": 4.7,
+            "delay_prob": 0.2
+          },
+          {
+            "origin": "Mundra",
+            "destination": "Jebel Ali",
+            "mode": "road",
+            "cost": 1083.93,
+            "transit_time": 20.9,
+            "delay_prob": 0.17
+          },
+          {
+            "origin": "Jebel Ali",
+            "destination": "Mombasa",
+            "mode": "sea",
+            "cost": 538.87,
+            "transit_time": 10.7,
+            "delay_prob": 0.17
+          }
+        ],
+        "total_cost": 2704.43,
+        "total_transit_time": 36.3,
+        "avg_delay_prob": 0.18,
+        "congestion_risk": 0.46,
+        "geopolitical_risk": 0.32,
+        "archetype": "cheap_slow"
+      },
+      {
+        "route_id": "R019_5",
+        "legs": [
+          {
+            "origin": "Chennai",
+            "destination": "Colombo",
+            "mode": "air",
+            "cost": 4809.61,
+            "transit_time": 7.9,
+            "delay_prob": 0.13
+          },
+          {
+            "origin": "Colombo",
+            "destination": "Mombasa",
+            "mode": "sea",
+            "cost": 822.51,
+            "transit_time": 3.4,
+            "delay_prob": 0.13
+          }
+        ],
+        "total_cost": 5632.12,
+        "total_transit_time": 11.3,
+        "avg_delay_prob": 0.13,
+        "congestion_risk": 0.19,
+        "geopolitical_risk": 0.11,
+        "archetype": "fast_expensive"
+      }
+    ]
+  },
+  {
+    "shipment_id": "S020",
+    "origin": "Shenzhen",
+    "destination": "Vancouver",
+    "cargo_type": "consumer_electronics",
+    "routes": [
+      {
+        "route_id": "R020_1",
+        "legs": [
+          {
+            "origin": "Shenzhen",
+            "destination": "Busan",
+            "mode": "sea",
+            "cost": 1173.97,
+            "transit_time": 27.7,
+            "delay_prob": 0.29
+          },
+          {
+            "origin": "Busan",
+            "destination": "Vancouver",
+            "mode": "sea",
+            "cost": 953.63,
+            "transit_time": 5.9,
+            "delay_prob": 0.24
+          }
+        ],
+        "total_cost": 2127.6,
+        "total_transit_time": 33.6,
+        "avg_delay_prob": 0.265,
+        "congestion_risk": 0.44,
+        "geopolitical_risk": 0.23,
+        "archetype": "cheap_slow"
+      },
+      {
+        "route_id": "R020_2",
+        "legs": [
+          {
+            "origin": "Shenzhen",
+            "destination": "Kaohsiung",
+            "mode": "air",
+            "cost": 829.25,
+            "transit_time": 0.6,
+            "delay_prob": 0.14
+          },
+          {
+            "origin": "Kaohsiung",
+            "destination": "Yokohama",
+            "mode": "sea",
+            "cost": 2510.89,
+            "transit_time": 5.1,
+            "delay_prob": 0.1
+          },
+          {
+            "origin": "Yokohama",
+            "destination": "Vancouver",
+            "mode": "sea",
+            "cost": 3625.17,
+            "transit_time": 4.0,
+            "delay_prob": 0.06
+          }
+        ],
+        "total_cost": 6965.31,
+        "total_transit_time": 9.7,
+        "avg_delay_prob": 0.1,
+        "congestion_risk": 0.19,
+        "geopolitical_risk": 0.13,
+        "archetype": "fast_expensive"
+      },
+      {
+        "route_id": "R020_3",
+        "legs": [
+          {
+            "origin": "Shenzhen",
+            "destination": "Hong Kong",
+            "mode": "air",
+            "cost": 4432.66,
+            "transit_time": 4.3,
+            "delay_prob": 0.09
+          },
+          {
+            "origin": "Hong Kong",
+            "destination": "Vancouver",
+            "mode": "air",
+            "cost": 3976.0,
+            "transit_time": 4.6,
+            "delay_prob": 0.09
+          }
+        ],
+        "total_cost": 8408.66,
+        "total_transit_time": 8.9,
+        "avg_delay_prob": 0.09,
+        "congestion_risk": 0.12,
+        "geopolitical_risk": 0.08,
+        "archetype": "fast_expensive"
+      },
+      {
+        "route_id": "R020_4",
+        "legs": [
+          {
+            "origin": "Shenzhen",
+            "destination": "Xiamen",
+            "mode": "air",
+            "cost": 2268.75,
+            "transit_time": 0.5,
+            "delay_prob": 0.22
+          },
+          {
+            "origin": "Xiamen",
+            "destination": "Shanghai",
+            "mode": "sea",
+            "cost": 1064.34,
+            "transit_time": 12.3,
+            "delay_prob": 0.17
+          },
+          {
+            "origin": "Shanghai",
+            "destination": "Vancouver",
+            "mode": "sea",
+            "cost": 463.62,
+            "transit_time": 6.3,
+            "delay_prob": 0.24
+          }
+        ],
+        "total_cost": 3796.71,
+        "total_transit_time": 19.1,
+        "avg_delay_prob": 0.21,
+        "congestion_risk": 0.2,
+        "geopolitical_risk": 0.12,
+        "archetype": "balanced"
+      },
+      {
+        "route_id": "R020_5",
+        "legs": [
+          {
+            "origin": "Shenzhen",
+            "destination": "Busan",
+            "mode": "sea",
+            "cost": 1203.44,
+            "transit_time": 12.0,
+            "delay_prob": 0.36
+          },
+          {
+            "origin": "Busan",
+            "destination": "Vancouver",
+            "mode": "sea",
+            "cost": 2206.9,
+            "transit_time": 6.1,
+            "delay_prob": 0.46
+          }
+        ],
+        "total_cost": 3410.34,
+        "total_transit_time": 18.1,
+        "avg_delay_prob": 0.41,
+        "congestion_risk": 0.7,
+        "geopolitical_risk": 0.67,
+        "archetype": "risky_shortcut"
+      }
+    ]
+  },
+  {
+    "shipment_id": "S021",
+    "origin": "Shanghai",
+    "destination": "Rotterdam",
+    "cargo_type": "electronics",
+    "routes": [
+      {
+        "route_id": "R021_1",
+        "legs": [
+          {
+            "origin": "Shanghai",
+            "destination": "Singapore",
+            "mode": "sea",
+            "cost": 701.25,
+            "transit_time": 12.9,
+            "delay_prob": 0.34
+          },
+          {
+            "origin": "Singapore",
+            "destination": "Suez Canal",
+            "mode": "sea",
+            "cost": 1134.23,
+            "transit_time": 10.1,
+            "delay_prob": 0.31
+          },
+          {
+            "origin": "Suez Canal",
+            "destination": "Rotterdam",
+            "mode": "road",
+            "cost": 372.3,
+            "transit_time": 7.0,
+            "delay_prob": 0.15
+          }
+        ],
+        "total_cost": 2207.78,
+        "total_transit_time": 30.0,
+        "avg_delay_prob": 0.267,
+        "congestion_risk": 0.26,
+        "geopolitical_risk": 0.2,
+        "archetype": "cheap_slow"
+      },
+      {
+        "route_id": "R021_2",
+        "legs": [
+          {
+            "origin": "Shanghai",
+            "destination": "Busan",
+            "mode": "sea",
+            "cost": 1245.75,
+            "transit_time": 20.2,
+            "delay_prob": 0.3
+          },
+          {
+            "origin": "Busan",
+            "destination": "Suez Canal",
+            "mode": "sea",
+            "cost": 235.69,
+            "transit_time": 3.2,
+            "delay_prob": 0.22
+          },
+          {
+            "origin": "Suez Canal",
+            "destination": "Rotterdam",
+            "mode": "road",
+            "cost": 841.19,
+            "transit_time": 17.9,
+            "delay_prob": 0.28
+          }
+        ],
+        "total_cost": 2322.63,
+        "total_transit_time": 41.3,
+        "avg_delay_prob": 0.267,
+        "congestion_risk": 0.42,
+        "geopolitical_risk": 0.35,
+        "archetype": "cheap_slow"
+      },
+      {
+        "route_id": "R021_3",
+        "legs": [
+          {
+            "origin": "Shanghai",
+            "destination": "Hong Kong",
+            "mode": "sea",
+            "cost": 315.34,
+            "transit_time": 0.7,
+            "delay_prob": 0.23
+          },
+          {
+            "origin": "Hong Kong",
+            "destination": "Cape of Good Hope",
+            "mode": "sea",
+            "cost": 1674.43,
+            "transit_time": 4.0,
+            "delay_prob": 0.15
+          },
+          {
+            "origin": "Cape of Good Hope",
+            "destination": "Rotterdam",
+            "mode": "sea",
+            "cost": 2206.56,
+            "transit_time": 15.5,
+            "delay_prob": 0.22
+          }
+        ],
+        "total_cost": 4196.33,
+        "total_transit_time": 20.2,
+        "avg_delay_prob": 0.2,
+        "congestion_risk": 0.16,
+        "geopolitical_risk": 0.2,
+        "archetype": "balanced"
+      },
+      {
+        "route_id": "R021_4",
+        "legs": [
+          {
+            "origin": "Shanghai",
+            "destination": "Colombo",
+            "mode": "rail",
+            "cost": 318.19,
+            "transit_time": 8.1,
+            "delay_prob": 0.09
+          },
+          {
+            "origin": "Colombo",
+            "destination": "Piraeus",
+            "mode": "sea",
+            "cost": 4364.63,
+            "transit_time": 4.4,
+            "delay_prob": 0.08
+          },
+          {
+            "origin": "Piraeus",
+            "destination": "Rotterdam",
+            "mode": "air",
+            "cost": 1818.57,
+            "transit_time": 4.1,
+            "delay_prob": 0.12
+          }
+        ],
+        "total_cost": 6501.39,
+        "total_transit_time": 16.6,
+        "avg_delay_prob": 0.097,
+        "congestion_risk": 0.26,
+        "geopolitical_risk": 0.09,
+        "archetype": "fast_expensive"
+      },
+      {
+        "route_id": "R021_5",
+        "legs": [
+          {
+            "origin": "Shanghai",
+            "destination": "Singapore",
+            "mode": "sea",
+            "cost": 1697.17,
+            "transit_time": 8.3,
+            "delay_prob": 0.05
+          },
+          {
+            "origin": "Singapore",
+            "destination": "Suez Canal",
+            "mode": "sea",
+            "cost": 3922.03,
+            "transit_time": 2.9,
+            "delay_prob": 0.08
+          },
+          {
+            "origin": "Suez Canal",
+            "destination": "Rotterdam",
+            "mode": "sea",
+            "cost": 711.24,
+            "transit_time": 9.3,
+            "delay_prob": 0.06
+          }
+        ],
+        "total_cost": 6330.44,
+        "total_transit_time": 20.5,
+        "avg_delay_prob": 0.063,
+        "congestion_risk": 0.16,
+        "geopolitical_risk": 0.09,
+        "archetype": "premium_safe"
+      }
+    ]
+  },
+  {
+    "shipment_id": "S022",
+    "origin": "Mumbai",
+    "destination": "New York",
+    "cargo_type": "textiles",
+    "routes": [
+      {
+        "route_id": "R022_1",
+        "legs": [
+          {
+            "origin": "Mumbai",
+            "destination": "Colombo",
+            "mode": "sea",
+            "cost": 725.73,
+            "transit_time": 9.4,
+            "delay_prob": 0.39
+          },
+          {
+            "origin": "Colombo",
+            "destination": "Suez Canal",
+            "mode": "sea",
+            "cost": 1017.74,
+            "transit_time": 0.5,
+            "delay_prob": 0.44
+          },
+          {
+            "origin": "Suez Canal",
+            "destination": "Algeciras",
+            "mode": "rail",
+            "cost": 152.51,
+            "transit_time": 0.8,
+            "delay_prob": 0.47
+          },
+          {
+            "origin": "Algeciras",
+            "destination": "New York",
+            "mode": "air",
+            "cost": 648.99,
+            "transit_time": 9.4,
+            "delay_prob": 0.39
+          }
+        ],
+        "total_cost": 2544.97,
+        "total_transit_time": 20.1,
+        "avg_delay_prob": 0.422,
+        "congestion_risk": 0.62,
+        "geopolitical_risk": 0.69,
+        "archetype": "risky_shortcut"
+      },
+      {
+        "route_id": "R022_2",
+        "legs": [
+          {
+            "origin": "Mumbai",
+            "destination": "Jebel Ali",
+            "mode": "sea",
+            "cost": 1565.99,
+            "transit_time": 5.0,
+            "delay_prob": 0.08
+          },
+          {
+            "origin": "Jebel Ali",
+            "destination": "Gibraltar",
+            "mode": "rail",
+            "cost": 711.74,
+            "transit_time": 3.9,
+            "delay_prob": 0.09
+          },
+          {
+            "origin": "Gibraltar",
+            "destination": "New York",
+            "mode": "rail",
+            "cost": 4615.39,
+            "transit_time": 5.6,
+            "delay_prob": 0.08
+          }
+        ],
+        "total_cost": 6893.12,
+        "total_transit_time": 14.5,
+        "avg_delay_prob": 0.083,
+        "congestion_risk": 0.2,
+        "geopolitical_risk": 0.07,
+        "archetype": "fast_expensive"
+      },
+      {
+        "route_id": "R022_3",
+        "legs": [
+          {
+            "origin": "Mumbai",
+            "destination": "Singapore",
+            "mode": "sea",
+            "cost": 3221.67,
+            "transit_time": 8.6,
+            "delay_prob": 0.15
+          },
+          {
+            "origin": "Singapore",
+            "destination": "Cape of Good Hope",
+            "mode": "road",
+            "cost": 1595.68,
+            "transit_time": 10.7,
+            "delay_prob": 0.18
+          },
+          {
+            "origin": "Cape of Good Hope",
+            "destination": "New York",
+            "mode": "air",
+            "cost": 314.72,
+            "transit_time": 4.1,
+            "delay_prob": 0.23
+          }
+        ],
+        "total_cost": 5132.07,
+        "total_transit_time": 23.4,
+        "avg_delay_prob": 0.187,
+        "congestion_risk": 0.38,
+        "geopolitical_risk": 0.2,
+        "archetype": "balanced"
+      },
+      {
+        "route_id": "R022_4",
+        "legs": [
+          {
+            "origin": "Mumbai",
+            "destination": "Mundra",
+            "mode": "sea",
+            "cost": 483.3,
+            "transit_time": 0.5,
+            "delay_prob": 0.18
+          },
+          {
+            "origin": "Mundra",
+            "destination": "Suez Canal",
+            "mode": "sea",
+            "cost": 800.37,
+            "transit_time": 7.6,
+            "delay_prob": 0.11
+          },
+          {
+            "origin": "Suez Canal",
+            "destination": "Valencia",
+            "mode": "air",
+            "cost": 553.05,
+            "transit_time": 5.1,
+            "delay_prob": 0.25
+          },
+          {
+            "origin": "Valencia",
+            "destination": "New York",
+            "mode": "air",
+            "cost": 3147.52,
+            "transit_time": 11.1,
+            "delay_prob": 0.18
+          }
+        ],
+        "total_cost": 4984.24,
+        "total_transit_time": 24.3,
+        "avg_delay_prob": 0.18,
+        "congestion_risk": 0.36,
+        "geopolitical_risk": 0.11,
+        "archetype": "balanced"
+      },
+      {
+        "route_id": "R022_5",
+        "legs": [
+          {
+            "origin": "Mumbai",
+            "destination": "Colombo",
+            "mode": "road",
+            "cost": 604.67,
+            "transit_time": 12.0,
+            "delay_prob": 0.24
+          },
+          {
+            "origin": "Colombo",
+            "destination": "Suez Canal",
+            "mode": "sea",
+            "cost": 913.92,
+            "transit_time": 9.9,
+            "delay_prob": 0.16
+          },
+          {
+            "origin": "Suez Canal",
+            "destination": "Algeciras",
+            "mode": "sea",
+            "cost": 462.95,
+            "transit_time": 2.8,
+            "delay_prob": 0.18
+          },
+          {
+            "origin": "Algeciras",
+            "destination": "New York",
+            "mode": "sea",
+            "cost": 1179.79,
+            "transit_time": 14.9,
+            "delay_prob": 0.21
+          }
+        ],
+        "total_cost": 3161.33,
+        "total_transit_time": 39.6,
+        "avg_delay_prob": 0.198,
+        "congestion_risk": 0.34,
+        "geopolitical_risk": 0.34,
+        "archetype": "cheap_slow"
+      }
+    ]
+  },
+  {
+    "shipment_id": "S023",
+    "origin": "Sao Paulo",
+    "destination": "Hamburg",
+    "cargo_type": "agricultural",
+    "routes": [
+      {
+        "route_id": "R023_1",
+        "legs": [
+          {
+            "origin": "Sao Paulo",
+            "destination": "Santos",
+            "mode": "sea",
+            "cost": 874.71,
+            "transit_time": 18.5,
+            "delay_prob": 0.29
+          },
+          {
+            "origin": "Santos",
+            "destination": "Las Palmas",
+            "mode": "sea",
+            "cost": 824.03,
+            "transit_time": 3.0,
+            "delay_prob": 0.32
+          },
+          {
+            "origin": "Las Palmas",
+            "destination": "Hamburg",
+            "mode": "sea",
+            "cost": 276.5,
+            "transit_time": 13.0,
+            "delay_prob": 0.32
+          }
+        ],
+        "total_cost": 1975.24,
+        "total_transit_time": 34.5,
+        "avg_delay_prob": 0.31,
+        "congestion_risk": 0.26,
+        "geopolitical_risk": 0.26,
+        "archetype": "cheap_slow"
+      },
+      {
+        "route_id": "R023_2",
+        "legs": [
+          {
+            "origin": "Sao Paulo",
+            "destination": "Buenos Aires",
+            "mode": "air",
+            "cost": 3164.02,
+            "transit_time": 5.1,
+            "delay_prob": 0.15
+          },
+          {
+            "origin": "Buenos Aires",
+            "destination": "Dakar",
+            "mode": "air",
+            "cost": 1718.59,
+            "transit_time": 6.4,
+            "delay_prob": 0.13
+          },
+          {
+            "origin": "Dakar",
+            "destination": "Hamburg",
+            "mode": "sea",
+            "cost": 2636.1,
+            "transit_time": 3.0,
+            "delay_prob": 0.08
+          }
+        ],
+        "total_cost": 7518.71,
+        "total_transit_time": 14.5,
+        "avg_delay_prob": 0.12,
+        "congestion_risk": 0.11,
+        "geopolitical_risk": 0.12,
+        "archetype": "fast_expensive"
+      },
+      {
+        "route_id": "R023_3",
+        "legs": [
+          {
+            "origin": "Sao Paulo",
+            "destination": "Itajai",
+            "mode": "sea",
+            "cost": 917.97,
+            "transit_time": 9.4,
+            "delay_prob": 0.18
+          },
+          {
+            "origin": "Itajai",
+            "destination": "Lisbon",
+            "mode": "sea",
+            "cost": 472.99,
+            "transit_time": 11.1,
+            "delay_prob": 0.26
+          },
+          {
+            "origin": "Lisbon",
+            "destination": "Hamburg",
+            "mode": "sea",
+            "cost": 1086.99,
+            "transit_time": 12.5,
+            "delay_prob": 0.24
+          }
+        ],
+        "total_cost": 2477.95,
+        "total_transit_time": 33.0,
+        "avg_delay_prob": 0.227,
+        "congestion_risk": 0.31,
+        "geopolitical_risk": 0.12,
+        "archetype": "cheap_slow"
+      },
+      {
+        "route_id": "R023_4",
+        "legs": [
+          {
+            "origin": "Sao Paulo",
+            "destination": "Paranagua",
+            "mode": "air",
+            "cost": 1326.01,
+            "transit_time": 3.4,
+            "delay_prob": 0.15
+          },
+          {
+            "origin": "Paranagua",
+            "destination": "Tanger Med",
+            "mode": "sea",
+            "cost": 534.97,
+            "transit_time": 7.0,
+            "delay_prob": 0.17
+          },
+          {
+            "origin": "Tanger Med",
+            "destination": "Hamburg",
+            "mode": "sea",
+            "cost": 1864.55,
+            "transit_time": 12.3,
+            "delay_prob": 0.17
+          }
+        ],
+        "total_cost": 3725.53,
+        "total_transit_time": 22.7,
+        "avg_delay_prob": 0.163,
+        "congestion_risk": 0.16,
+        "geopolitical_risk": 0.24,
+        "archetype": "balanced"
+      }
+    ]
+  },
+  {
+    "shipment_id": "S024",
+    "origin": "Los Angeles",
+    "destination": "Tokyo",
+    "cargo_type": "machinery",
+    "routes": [
+      {
+        "route_id": "R024_1",
+        "legs": [
+          {
+            "origin": "Los Angeles",
+            "destination": "Honolulu",
+            "mode": "sea",
+            "cost": 3606.82,
+            "transit_time": 13.6,
+            "delay_prob": 0.06
+          },
+          {
+            "origin": "Honolulu",
+            "destination": "Tokyo",
+            "mode": "air",
+            "cost": 2877.93,
+            "transit_time": 0.5,
+            "delay_prob": 0.08
+          }
+        ],
+        "total_cost": 6484.75,
+        "total_transit_time": 14.1,
+        "avg_delay_prob": 0.07,
+        "congestion_risk": 0.18,
+        "geopolitical_risk": 0.06,
+        "archetype": "fast_expensive"
+      },
+      {
+        "route_id": "R024_2",
+        "legs": [
+          {
+            "origin": "Los Angeles",
+            "destination": "Vancouver",
+            "mode": "sea",
+            "cost": 725.67,
+            "transit_time": 4.3,
+            "delay_prob": 0.46
+          },
+          {
+            "origin": "Vancouver",
+            "destination": "Busan",
+            "mode": "sea",
+            "cost": 577.7,
+            "transit_time": 5.3,
+            "delay_prob": 0.33
+          },
+          {
+            "origin": "Busan",
+            "destination": "Tokyo",
+            "mode": "rail",
+            "cost": 773.36,
+            "transit_time": 8.0,
+            "delay_prob": 0.39
+          }
+        ],
+        "total_cost": 2076.73,
+        "total_transit_time": 17.6,
+        "avg_delay_prob": 0.393,
+        "congestion_risk": 0.62,
+        "geopolitical_risk": 0.63,
+        "archetype": "risky_shortcut"
+      },
+      {
+        "route_id": "R024_3",
+        "legs": [
+          {
+            "origin": "Los Angeles",
+            "destination": "Long Beach",
+            "mode": "road",
+            "cost": 1672.16,
+            "transit_time": 13.7,
+            "delay_prob": 0.18
+          },
+          {
+            "origin": "Long Beach",
+            "destination": "Yokohama",
+            "mode": "rail",
+            "cost": 167.7,
+            "transit_time": 15.4,
+            "delay_prob": 0.18
+          },
+          {
+            "origin": "Yokohama",
+            "destination": "Tokyo",
+            "mode": "sea",
+            "cost": 162.11,
+            "transit_time": 10.0,
+            "delay_prob": 0.21
+          }
+        ],
+        "total_cost": 2001.97,
+        "total_transit_time": 39.1,
+        "avg_delay_prob": 0.19,
+        "congestion_risk": 0.4,
+        "geopolitical_risk": 0.31,
+        "archetype": "cheap_slow"
+      },
+      {
+        "route_id": "R024_4",
+        "legs": [
+          {
+            "origin": "Los Angeles",
+            "destination": "Seattle",
+            "mode": "sea",
+            "cost": 1462.87,
+            "transit_time": 13.9,
+            "delay_prob": 0.12
+          },
+          {
+            "origin": "Seattle",
+            "destination": "Kobe",
+            "mode": "road",
+            "cost": 1405.85,
+            "transit_time": 0.5,
+            "delay_prob": 0.15
+          },
+          {
+            "origin": "Kobe",
+            "destination": "Tokyo",
+            "mode": "sea",
+            "cost": 1615.58,
+            "transit_time": 9.7,
+            "delay_prob": 0.23
+          }
+        ],
+        "total_cost": 4484.3,
+        "total_transit_time": 24.1,
+        "avg_delay_prob": 0.167,
+        "congestion_risk": 0.3,
+        "geopolitical_risk": 0.14,
+        "archetype": "balanced"
+      },
+      {
+        "route_id": "R024_5",
+        "legs": [
+          {
+            "origin": "Los Angeles",
+            "destination": "Honolulu",
+            "mode": "air",
+            "cost": 5594.12,
+            "transit_time": 1.7,
+            "delay_prob": 0.1
+          },
+          {
+            "origin": "Honolulu",
+            "destination": "Tokyo",
+            "mode": "air",
+            "cost": 2200.45,
+            "transit_time": 16.0,
+            "delay_prob": 0.13
+          }
+        ],
+        "total_cost": 7794.57,
+        "total_transit_time": 17.7,
+        "avg_delay_prob": 0.115,
+        "congestion_risk": 0.26,
+        "geopolitical_risk": 0.09,
+        "archetype": "fast_expensive"
+      }
+    ]
+  },
+  {
+    "shipment_id": "S025",
+    "origin": "Dubai",
+    "destination": "London",
+    "cargo_type": "luxury_goods",
+    "routes": [
+      {
+        "route_id": "R025_1",
+        "legs": [
+          {
+            "origin": "Dubai",
+            "destination": "Jebel Ali",
+            "mode": "air",
+            "cost": 830.76,
+            "transit_time": 9.6,
+            "delay_prob": 0.08
+          },
+          {
+            "origin": "Jebel Ali",
+            "destination": "Piraeus",
+            "mode": "sea",
+            "cost": 1568.84,
+            "transit_time": 0.8,
+            "delay_prob": 0.1
+          },
+          {
+            "origin": "Piraeus",
+            "destination": "Felixstowe",
+            "mode": "rail",
+            "cost": 1863.49,
+            "transit_time": 1.8,
+            "delay_prob": 0.07
+          },
+          {
+            "origin": "Felixstowe",
+            "destination": "London",
+            "mode": "air",
+            "cost": 1766.92,
+            "transit_time": 2.7,
+            "delay_prob": 0.08
+          }
+        ],
+        "total_cost": 6030.01,
+        "total_transit_time": 14.9,
+        "avg_delay_prob": 0.083,
+        "congestion_risk": 0.25,
+        "geopolitical_risk": 0.16,
+        "archetype": "fast_expensive"
+      },
+      {
+        "route_id": "R025_2",
+        "legs": [
+          {
+            "origin": "Dubai",
+            "destination": "Salalah",
+            "mode": "air",
+            "cost": 1749.53,
+            "transit_time": 3.3,
+            "delay_prob": 0.13
+          },
+          {
+            "origin": "Salalah",
+            "destination": "Algeciras",
+            "mode": "sea",
+            "cost": 551.36,
+            "transit_time": 14.4,
+            "delay_prob": 0.15
+          },
+          {
+            "origin": "Algeciras",
+            "destination": "Southampton",
+            "mode": "air",
+            "cost": 706.95,
+            "transit_time": 4.4,
+            "delay_prob": 0.24
+          },
+          {
+            "origin": "Southampton",
+            "destination": "London",
+            "mode": "sea",
+            "cost": 1600.44,
+            "transit_time": 4.3,
+            "delay_prob": 0.14
+          }
+        ],
+        "total_cost": 4608.28,
+        "total_transit_time": 26.4,
+        "avg_delay_prob": 0.165,
+        "congestion_risk": 0.32,
+        "geopolitical_risk": 0.16,
+        "archetype": "balanced"
+      },
+      {
+        "route_id": "R025_3",
+        "legs": [
+          {
+            "origin": "Dubai",
+            "destination": "Jeddah",
+            "mode": "sea",
+            "cost": 4159.28,
+            "transit_time": 3.5,
+            "delay_prob": 0.09
+          },
+          {
+            "origin": "Jeddah",
+            "destination": "Genoa",
+            "mode": "sea",
+            "cost": 3505.76,
+            "transit_time": 8.6,
+            "delay_prob": 0.1
+          },
+          {
+            "origin": "Genoa",
+            "destination": "London",
+            "mode": "rail",
+            "cost": 1265.52,
+            "transit_time": 4.2,
+            "delay_prob": 0.1
+          }
+        ],
+        "total_cost": 8930.56,
+        "total_transit_time": 16.3,
+        "avg_delay_prob": 0.097,
+        "congestion_risk": 0.24,
+        "geopolitical_risk": 0.07,
+        "archetype": "fast_expensive"
+      },
+      {
+        "route_id": "R025_4",
+        "legs": [
+          {
+            "origin": "Dubai",
+            "destination": "Muscat",
+            "mode": "sea",
+            "cost": 310.1,
+            "transit_time": 1.6,
+            "delay_prob": 0.3
+          },
+          {
+            "origin": "Muscat",
+            "destination": "Suez Canal",
+            "mode": "rail",
+            "cost": 856.72,
+            "transit_time": 12.5,
+            "delay_prob": 0.26
+          },
+          {
+            "origin": "Suez Canal",
+            "destination": "Antwerp",
+            "mode": "rail",
+            "cost": 679.2,
+            "transit_time": 21.7,
+            "delay_prob": 0.23
+          },
+          {
+            "origin": "Antwerp",
+            "destination": "London",
+            "mode": "sea",
+            "cost": 815.93,
+            "transit_time": 3.0,
+            "delay_prob": 0.33
+          }
+        ],
+        "total_cost": 2661.95,
+        "total_transit_time": 38.8,
+        "avg_delay_prob": 0.28,
+        "congestion_risk": 0.3,
+        "geopolitical_risk": 0.34,
+        "archetype": "cheap_slow"
+      },
+      {
+        "route_id": "R025_5",
+        "legs": [
+          {
+            "origin": "Dubai",
+            "destination": "Jebel Ali",
+            "mode": "sea",
+            "cost": 969.54,
+            "transit_time": 10.4,
+            "delay_prob": 0.33
+          },
+          {
+            "origin": "Jebel Ali",
+            "destination": "Piraeus",
+            "mode": "rail",
+            "cost": 95.53,
+            "transit_time": 13.5,
+            "delay_prob": 0.33
+          },
+          {
+            "origin": "Piraeus",
+            "destination": "Felixstowe",
+            "mode": "sea",
+            "cost": 613.09,
+            "transit_time": 13.2,
+            "delay_prob": 0.23
+          },
+          {
+            "origin": "Felixstowe",
+            "destination": "London",
+            "mode": "rail",
+            "cost": 571.46,
+            "transit_time": 2.5,
+            "delay_prob": 0.34
+          }
+        ],
+        "total_cost": 2249.62,
+        "total_transit_time": 39.6,
+        "avg_delay_prob": 0.307,
+        "congestion_risk": 0.48,
+        "geopolitical_risk": 0.32,
+        "archetype": "cheap_slow"
+      }
+    ]
+  },
+  {
+    "shipment_id": "S026",
+    "origin": "Ho Chi Minh City",
+    "destination": "Los Angeles",
+    "cargo_type": "garments",
+    "routes": [
+      {
+        "route_id": "R026_1",
+        "legs": [
+          {
+            "origin": "Ho Chi Minh City",
+            "destination": "Singapore",
+            "mode": "road",
+            "cost": 1492.4,
+            "transit_time": 12.8,
+            "delay_prob": 0.14
+          },
+          {
+            "origin": "Singapore",
+            "destination": "Busan",
+            "mode": "air",
+            "cost": 2106.52,
+            "transit_time": 1.9,
+            "delay_prob": 0.15
+          },
+          {
+            "origin": "Busan",
+            "destination": "Los Angeles",
+            "mode": "air",
+            "cost": 1722.23,
+            "transit_time": 7.3,
+            "delay_prob": 0.2
+          }
+        ],
+        "total_cost": 5321.15,
+        "total_transit_time": 22.0,
+        "avg_delay_prob": 0.163,
+        "congestion_risk": 0.15,
+        "geopolitical_risk": 0.15,
+        "archetype": "balanced"
+      },
+      {
+        "route_id": "R026_2",
+        "legs": [
+          {
+            "origin": "Ho Chi Minh City",
+            "destination": "Hong Kong",
+            "mode": "sea",
+            "cost": 296.27,
+            "transit_time": 14.0,
+            "delay_prob": 0.23
+          },
+          {
+            "origin": "Hong Kong",
+            "destination": "Yokohama",
+            "mode": "sea",
+            "cost": 937.08,
+            "transit_time": 14.8,
+            "delay_prob": 0.35
+          },
+          {
+            "origin": "Yokohama",
+            "destination": "Los Angeles",
+            "mode": "sea",
+            "cost": 979.68,
+            "transit_time": 11.3,
+            "delay_prob": 0.34
+          }
+        ],
+        "total_cost": 2213.03,
+        "total_transit_time": 40.1,
+        "avg_delay_prob": 0.307,
+        "congestion_risk": 0.35,
+        "geopolitical_risk": 0.21,
+        "archetype": "cheap_slow"
+      },
+      {
+        "route_id": "R026_3",
+        "legs": [
+          {
+            "origin": "Ho Chi Minh City",
+            "destination": "Cai Mep",
+            "mode": "sea",
+            "cost": 2645.11,
+            "transit_time": 3.2,
+            "delay_prob": 0.1
+          },
+          {
+            "origin": "Cai Mep",
+            "destination": "Kaohsiung",
+            "mode": "rail",
+            "cost": 2601.59,
+            "transit_time": 2.1,
+            "delay_prob": 0.12
+          },
+          {
+            "origin": "Kaohsiung",
+            "destination": "Los Angeles",
+            "mode": "air",
+            "cost": 1187.78,
+            "transit_time": 6.0,
+            "delay_prob": 0.14
+          }
+        ],
+        "total_cost": 6434.48,
+        "total_transit_time": 11.3,
+        "avg_delay_prob": 0.12,
+        "congestion_risk": 0.24,
+        "geopolitical_risk": 0.15,
+        "archetype": "fast_expensive"
+      }
+    ]
+  },
+  {
+    "shipment_id": "S027",
+    "origin": "Sydney",
+    "destination": "Dubai",
+    "cargo_type": "raw_materials",
+    "routes": [
+      {
+        "route_id": "R027_1",
+        "legs": [
+          {
+            "origin": "Sydney",
+            "destination": "Melbourne",
+            "mode": "air",
+            "cost": 2009.6,
+            "transit_time": 8.7,
+            "delay_prob": 0.22
+          },
+          {
+            "origin": "Melbourne",
+            "destination": "Singapore",
+            "mode": "sea",
+            "cost": 759.31,
+            "transit_time": 7.2,
+            "delay_prob": 0.2
+          },
+          {
+            "origin": "Singapore",
+            "destination": "Dubai",
+            "mode": "sea",
+            "cost": 1426.54,
+            "transit_time": 7.6,
+            "delay_prob": 0.22
+          }
+        ],
+        "total_cost": 4195.45,
+        "total_transit_time": 23.5,
+        "avg_delay_prob": 0.213,
+        "congestion_risk": 0.28,
+        "geopolitical_risk": 0.15,
+        "archetype": "balanced"
+      },
+      {
+        "route_id": "R027_2",
+        "legs": [
+          {
+            "origin": "Sydney",
+            "destination": "Brisbane",
+            "mode": "sea",
+            "cost": 2268.46,
+            "transit_time": 6.7,
+            "delay_prob": 0.17
+          },
+          {
+            "origin": "Brisbane",
+            "destination": "Colombo",
+            "mode": "sea",
+            "cost": 2471.32,
+            "transit_time": 2.0,
+            "delay_prob": 0.21
+          },
+          {
+            "origin": "Colombo",
+            "destination": "Dubai",
+            "mode": "sea",
+            "cost": 553.33,
+            "transit_time": 10.6,
+            "delay_prob": 0.23
+          }
+        ],
+        "total_cost": 5293.11,
+        "total_transit_time": 19.3,
+        "avg_delay_prob": 0.203,
+        "congestion_risk": 0.16,
+        "geopolitical_risk": 0.12,
+        "archetype": "balanced"
+      },
+      {
+        "route_id": "R027_3",
+        "legs": [
+          {
+            "origin": "Sydney",
+            "destination": "Fremantle",
+            "mode": "sea",
+            "cost": 864.32,
+            "transit_time": 3.0,
+            "delay_prob": 0.19
+          },
+          {
+            "origin": "Fremantle",
+            "destination": "Jebel Ali",
+            "mode": "sea",
+            "cost": 1040.61,
+            "transit_time": 35.0,
+            "delay_prob": 0.23
+          },
+          {
+            "origin": "Jebel Ali",
+            "destination": "Dubai",
+            "mode": "sea",
+            "cost": 476.66,
+            "transit_time": 0.5,
+            "delay_prob": 0.26
+          }
+        ],
+        "total_cost": 2381.59,
+        "total_transit_time": 38.5,
+        "avg_delay_prob": 0.227,
+        "congestion_risk": 0.47,
+        "geopolitical_risk": 0.35,
+        "archetype": "cheap_slow"
+      },
+      {
+        "route_id": "R027_4",
+        "legs": [
+          {
+            "origin": "Sydney",
+            "destination": "Port Kelang",
+            "mode": "air",
+            "cost": 4081.26,
+            "transit_time": 5.1,
+            "delay_prob": 0.15
+          },
+          {
+            "origin": "Port Kelang",
+            "destination": "Dubai",
+            "mode": "air",
+            "cost": 3070.99,
+            "transit_time": 5.8,
+            "delay_prob": 0.14
+          }
+        ],
+        "total_cost": 7152.25,
+        "total_transit_time": 10.9,
+        "avg_delay_prob": 0.145,
+        "congestion_risk": 0.28,
+        "geopolitical_risk": 0.11,
+        "archetype": "fast_expensive"
+      }
+    ]
+  },
+  {
+    "shipment_id": "S028",
+    "origin": "Busan",
+    "destination": "Felixstowe",
+    "cargo_type": "auto_parts",
+    "routes": [
+      {
+        "route_id": "R028_1",
+        "legs": [
+          {
+            "origin": "Busan",
+            "destination": "Shanghai",
+            "mode": "air",
+            "cost": 704.63,
+            "transit_time": 4.7,
+            "delay_prob": 0.12
+          },
+          {
+            "origin": "Shanghai",
+            "destination": "Singapore",
+            "mode": "road",
+            "cost": 2121.15,
+            "transit_time": 0.5,
+            "delay_prob": 0.1
+          },
+          {
+            "origin": "Singapore",
+            "destination": "Suez Canal",
+            "mode": "sea",
+            "cost": 2087.93,
+            "transit_time": 0.5,
+            "delay_prob": 0.07
+          },
+          {
+            "origin": "Suez Canal",
+            "destination": "Felixstowe",
+            "mode": "rail",
+            "cost": 2873.66,
+            "transit_time": 6.3,
+            "delay_prob": 0.08
+          }
+        ],
+        "total_cost": 7787.37,
+        "total_transit_time": 12.0,
+        "avg_delay_prob": 0.093,
+        "congestion_risk": 0.25,
+        "geopolitical_risk": 0.07,
+        "archetype": "fast_expensive"
+      },
+      {
+        "route_id": "R028_2",
+        "legs": [
+          {
+            "origin": "Busan",
+            "destination": "Yokohama",
+            "mode": "sea",
+            "cost": 1200.64,
+            "transit_time": 2.6,
+            "delay_prob": 0.16
+          },
+          {
+            "origin": "Yokohama",
+            "destination": "Colombo",
+            "mode": "sea",
+            "cost": 1385.12,
+            "transit_time": 0.8,
+            "delay_prob": 0.23
+          },
+          {
+            "origin": "Colombo",
+            "destination": "Piraeus",
+            "mode": "road",
+            "cost": 24.52,
+            "transit_time": 15.1,
+            "delay_prob": 0.19
+          },
+          {
+            "origin": "Piraeus",
+            "destination": "Felixstowe",
+            "mode": "sea",
+            "cost": 322.99,
+            "transit_time": 17.8,
+            "delay_prob": 0.16
+          }
+        ],
+        "total_cost": 2933.27,
+        "total_transit_time": 36.3,
+        "avg_delay_prob": 0.185,
+        "congestion_risk": 0.32,
+        "geopolitical_risk": 0.3,
+        "archetype": "cheap_slow"
+      },
+      {
+        "route_id": "R028_3",
+        "legs": [
+          {
+            "origin": "Busan",
+            "destination": "Ningbo",
+            "mode": "sea",
+            "cost": 1814.59,
+            "transit_time": 6.0,
+            "delay_prob": 0.13
+          },
+          {
+            "origin": "Ningbo",
+            "destination": "Port Said",
+            "mode": "rail",
+            "cost": 2041.03,
+            "transit_time": 2.8,
+            "delay_prob": 0.11
+          },
+          {
+            "origin": "Port Said",
+            "destination": "Felixstowe",
+            "mode": "rail",
+            "cost": 973.17,
+            "transit_time": 13.0,
+            "delay_prob": 0.23
+          }
+        ],
+        "total_cost": 4828.79,
+        "total_transit_time": 21.8,
+        "avg_delay_prob": 0.157,
+        "congestion_risk": 0.31,
+        "geopolitical_risk": 0.16,
+        "archetype": "balanced"
+      }
+    ]
+  },
+  {
+    "shipment_id": "S029",
+    "origin": "Chennai",
+    "destination": "Mombasa",
+    "cargo_type": "pharmaceuticals",
+    "routes": [
+      {
+        "route_id": "R029_1",
+        "legs": [
+          {
+            "origin": "Chennai",
+            "destination": "Colombo",
+            "mode": "road",
+            "cost": 2134.93,
+            "transit_time": 11.6,
+            "delay_prob": 0.24
+          },
+          {
+            "origin": "Colombo",
+            "destination": "Mombasa",
+            "mode": "sea",
+            "cost": 765.2,
+            "transit_time": 23.2,
+            "delay_prob": 0.21
+          }
+        ],
+        "total_cost": 2900.13,
+        "total_transit_time": 34.8,
+        "avg_delay_prob": 0.225,
+        "congestion_risk": 0.45,
+        "geopolitical_risk": 0.33,
+        "archetype": "cheap_slow"
+      },
+      {
+        "route_id": "R029_2",
+        "legs": [
+          {
+            "origin": "Chennai",
+            "destination": "Tuticorin",
+            "mode": "sea",
+            "cost": 4454.98,
+            "transit_time": 2.0,
+            "delay_prob": 0.13
+          },
+          {
+            "origin": "Tuticorin",
+            "destination": "Salalah",
+            "mode": "sea",
+            "cost": 1071.94,
+            "transit_time": 6.5,
+            "delay_prob": 0.12
+          },
+          {
+            "origin": "Salalah",
+            "destination": "Mombasa",
+            "mode": "air",
+            "cost": 1941.42,
+            "transit_time": 9.2,
+            "delay_prob": 0.08
+          }
+        ],
+        "total_cost": 7468.34,
+        "total_transit_time": 17.7,
+        "avg_delay_prob": 0.11,
+        "congestion_risk": 0.22,
+        "geopolitical_risk": 0.18,
+        "archetype": "fast_expensive"
+      },
+      {
+        "route_id": "R029_3",
+        "legs": [
+          {
+            "origin": "Chennai",
+            "destination": "Visakhapatnam",
+            "mode": "rail",
+            "cost": 1164.75,
+            "transit_time": 14.7,
+            "delay_prob": 0.22
+          },
+          {
+            "origin": "Visakhapatnam",
+            "destination": "Mombasa",
+            "mode": "rail",
+            "cost": 898.68,
+            "transit_time": 26.7,
+            "delay_prob": 0.15
+          }
+        ],
+        "total_cost": 2063.43,
+        "total_transit_time": 41.4,
+        "avg_delay_prob": 0.185,
+        "congestion_risk": 0.49,
+        "geopolitical_risk": 0.13,
+        "archetype": "cheap_slow"
+      },
+      {
+        "route_id": "R029_4",
+        "legs": [
+          {
+            "origin": "Chennai",
+            "destination": "Mundra",
+            "mode": "sea",
+            "cost": 1268.66,
+            "transit_time": 9.7,
+            "delay_prob": 0.16
+          },
+          {
+            "origin": "Mundra",
+            "destination": "Jebel Ali",
+            "mode": "sea",
+            "cost": 3160.76,
+            "transit_time": 5.8,
+            "delay_prob": 0.15
+          },
+          {
+            "origin": "Jebel Ali",
+            "destination": "Mombasa",
+            "mode": "sea",
+            "cost": 1069.52,
+            "transit_time": 8.2,
+            "delay_prob": 0.18
+          }
+        ],
+        "total_cost": 5498.94,
+        "total_transit_time": 23.7,
+        "avg_delay_prob": 0.163,
+        "congestion_risk": 0.17,
+        "geopolitical_risk": 0.25,
+        "archetype": "balanced"
+      }
+    ]
+  },
+  {
+    "shipment_id": "S030",
+    "origin": "Shenzhen",
+    "destination": "Vancouver",
+    "cargo_type": "consumer_electronics",
+    "routes": [
+      {
+        "route_id": "R030_1",
+        "legs": [
+          {
+            "origin": "Shenzhen",
+            "destination": "Busan",
+            "mode": "sea",
+            "cost": 1433.9,
+            "transit_time": 8.4,
+            "delay_prob": 0.27
+          },
+          {
+            "origin": "Busan",
+            "destination": "Vancouver",
+            "mode": "sea",
+            "cost": 945.6,
+            "transit_time": 30.1,
+            "delay_prob": 0.18
+          }
+        ],
+        "total_cost": 2379.5,
+        "total_transit_time": 38.5,
+        "avg_delay_prob": 0.225,
+        "congestion_risk": 0.34,
+        "geopolitical_risk": 0.31,
+        "archetype": "cheap_slow"
+      },
+      {
+        "route_id": "R030_2",
+        "legs": [
+          {
+            "origin": "Shenzhen",
+            "destination": "Kaohsiung",
+            "mode": "air",
+            "cost": 1649.54,
+            "transit_time": 11.9,
+            "delay_prob": 0.13
+          },
+          {
+            "origin": "Kaohsiung",
+            "destination": "Yokohama",
+            "mode": "air",
+            "cost": 619.8,
+            "transit_time": 7.9,
+            "delay_prob": 0.13
+          },
+          {
+            "origin": "Yokohama",
+            "destination": "Vancouver",
+            "mode": "rail",
+            "cost": 1978.91,
+            "transit_time": 6.0,
+            "delay_prob": 0.17
+          }
+        ],
+        "total_cost": 4248.25,
+        "total_transit_time": 25.8,
+        "avg_delay_prob": 0.143,
+        "congestion_risk": 0.29,
+        "geopolitical_risk": 0.2,
+        "archetype": "balanced"
+      },
+      {
+        "route_id": "R030_3",
+        "legs": [
+          {
+            "origin": "Shenzhen",
+            "destination": "Hong Kong",
+            "mode": "road",
+            "cost": 1486.93,
+            "transit_time": 8.6,
+            "delay_prob": 0.16
+          },
+          {
+            "origin": "Hong Kong",
+            "destination": "Vancouver",
+            "mode": "air",
+            "cost": 1659.9,
+            "transit_time": 9.8,
+            "delay_prob": 0.13
+          }
+        ],
+        "total_cost": 3146.83,
+        "total_transit_time": 18.4,
+        "avg_delay_prob": 0.145,
+        "congestion_risk": 0.15,
+        "geopolitical_risk": 0.18,
+        "archetype": "balanced"
+      },
+      {
+        "route_id": "R030_4",
+        "legs": [
+          {
+            "origin": "Shenzhen",
+            "destination": "Xiamen",
+            "mode": "air",
+            "cost": 2568.99,
+            "transit_time": 6.6,
+            "delay_prob": 0.05
+          },
+          {
+            "origin": "Xiamen",
+            "destination": "Shanghai",
+            "mode": "rail",
+            "cost": 2375.43,
+            "transit_time": 0.5,
+            "delay_prob": 0.08
+          },
+          {
+            "origin": "Shanghai",
+            "destination": "Vancouver",
+            "mode": "road",
+            "cost": 1861.77,
+            "transit_time": 7.5,
+            "delay_prob": 0.05
+          }
+        ],
+        "total_cost": 6806.19,
+        "total_transit_time": 14.6,
+        "avg_delay_prob": 0.06,
+        "congestion_risk": 0.23,
+        "geopolitical_risk": 0.17,
+        "archetype": "fast_expensive"
+      }
+    ]
+  }
+]
