@@ -104,23 +104,39 @@ Shipment (routes)
 
 ### 3.2. Scoring formula
 
-For each metric \(k \in \{\text{cost}, \text{transit\_time}, \text{delay\_prob}, \text{congestion\_risk}, \text{geopolitical\_risk}\}\):
+Let $x_k(r)$ be the raw value of metric $k$ for route $r$, and let $\min_k$, $\max_k$ be the minimum and maximum of that metric among all routes of the **same shipment**. The metric set is:
 
-\[
-\text{norm}_k(r) =
-\begin{cases}
-0 & \text{if } \max_k = \min_k \\
-\dfrac{x_k(r) - \min_k}{\max_k - \min_k} & \text{otherwise}
-\end{cases}
-\]
+$$\mathcal{M} = \{\mathrm{cost},\; \mathrm{transit\_time},\; \mathrm{delay\_prob},\; \mathrm{congestion\_risk},\; \mathrm{geopolitical\_risk}\}.$$
 
-\[
-\text{Score}(r) = \sum_k w_k \cdot \text{norm}_k(r), \quad \sum_k w_k = 1,\quad w_k \ge 0
-\]
+All metrics are **minimize** objectives (lower is better).
 
-- Every criterion is a **minimize** objective (lower is better).
-- **Lower score = better**.
-- Minima and maxima \(\min_k, \max_k\) are computed **per shipment**, not over the full dataset—so normalization reflects the **relative** relationship among competing options in the same decision problem.
+**Step 1 — Min–Max normalization**
+
+If $\max_k \neq \min_k$:
+
+$$\mathrm{norm}_k(r) = \frac{x_k(r) - \min_k}{\max_k - \min_k}$$
+
+If $\max_k = \min_k$ (all routes share the same value on metric $k$):
+
+$$\mathrm{norm}_k(r) = 0$$
+
+(so that metric contributes no discrimination).
+
+**Step 2 — Weighted aggregate score**
+
+$$\mathrm{Score}(r) = \sum_{k \in \mathcal{M}} w_k \cdot \mathrm{norm}_k(r)$$
+
+subject to:
+
+$$\sum_{k \in \mathcal{M}} w_k = 1, \qquad w_k \geq 0$$
+
+**Step 3 — Select the recommended route**
+
+$$r^{\star} = \arg\min_{r \in R} \mathrm{Score}(r)$$
+
+where $R$ is the set of candidate routes for the shipment. **Lower score is better.**
+
+Minima and maxima are computed **per shipment**, not over the full dataset—so normalization reflects the **relative** relationship among competing options in the same decision problem.
 
 ### 3.3. Pareto front
 
