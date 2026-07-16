@@ -1,4 +1,4 @@
-# Safiri AI — Shipment Route Optimization & Recommendation System
+# Shipment Route Optimization & Recommendation System
 
 A decision-support system that recommends the most suitable shipment route by
 evaluating multiple competing factors (cost, transit time, delay probability,
