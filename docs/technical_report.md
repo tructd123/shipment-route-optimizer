@@ -1,10 +1,10 @@
-# Technical Report — Safiri AI
+# Technical Report 
 
 **Multi-criteria shipment route recommendation system with explanations**
 
 | Field | Value |
 |-------|-------|
-| Project | Safiri AI — Shipment Route Optimization & Recommendation System |
+| Project | Shipment Route Optimization & Recommendation System |
 | Document version | 1.0 |
 | Date | 2026-07-15 |
 | Scope | Approach, design decisions, and system limitations |
@@ -30,7 +30,7 @@
 
 ## 1. Executive summary
 
-Safiri AI is a **Decision Support System (DSS)** for multi-criteria shipment route selection. It does **not** perform pathfinding or automated freight booking. Instead, it focuses on evaluating and recommending the most suitable option from a **set of routes that are already provided**. Specifically, the system:
+Shipment Route Optimization & Recommendation System is a **Decision Support System (DSS)** for multi-criteria shipment route selection. It does **not** perform pathfinding or automated freight booking. Instead, it focuses on evaluating and recommending the most suitable option from a **set of routes that are already provided**. Specifically, the system:
 
 1. **Evaluates** every route against five competing criteria (cost, transit time, delay probability, congestion risk, geopolitical risk).
 2. **Recommends** one route using a **weighted multi-criteria aggregate score**.
@@ -45,7 +45,7 @@ Within the system’s scope, a route is considered **optimal** when it attains t
 
 ### 2.1. Core requirements (from the assignment)
 
-| # | Requirement | How Safiri AI addresses it |
+| # | Requirement | How the Proposed System Addresses This Challenge |
 |---|-------------|----------------------------|
 | R1 | Evaluate multiple route options | Scoring engine + comparison table (CLI/UI) |
 | R2 | Recommend a route by criteria | Weighted score + weight profiles |
@@ -437,7 +437,7 @@ The following are **not required** for the current assignment but address stated
 
 ## 11. Conclusion
 
-Safiri AI implements a **transparent, reproducible, and verifiable** decision-support process for multi-criteria shipment routing by combining multi-criteria scoring, data normalization, Pareto analysis, explanation, and sensitivity assessment:
+Shipment Route Optimization & Recommendation System implements a **transparent, reproducible, and verifiable** decision-support process for multi-criteria shipment routing by combining multi-criteria scoring, data normalization, Pareto analysis, explanation, and sensitivity assessment:
 
 - **Approach:** Weighted Multi-Criteria Scoring + Min–Max normalization + Pareto context + template explanation + sensitivity/uncertainty analysis.  
 - **Key design decisions:** contextual optimality via configurable preference; per-shipment normalization; deterministic tie-break; archetype-tagged synthetic data; no LLM/external API dependency.  
@@ -480,4 +480,4 @@ python main.py --shipment-id S001 --sensitivity --monte-carlo
 
 ---
 
-*This document describes the system as implemented in the Safiri AI repository. Additional design background is in `docs/project_guide.md`. Vietnamese version: `docs/technical_report_vie.md`.*
+*This document describes the system as implemented in the shipment-route-optimizer repository. Additional design background is in `docs/project_guide.md`.
