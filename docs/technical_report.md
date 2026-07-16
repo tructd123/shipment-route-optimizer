@@ -478,6 +478,3 @@ python main.py --evaluate
 python main.py --shipment-id S001 --sensitivity --monte-carlo
 ```
 
----
-
-*This document describes the system as implemented in the shipment-route-optimizer repository. Additional design background is in `docs/project_guide.md`.
