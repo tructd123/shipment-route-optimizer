@@ -1,4 +1,4 @@
-"""Batch evaluation utilities for Safiri AI recommendations.
+"""Batch evaluation utilities for Shipment Route Optimization & Recommendation System recommendations.
 
 Computes decision-quality metrics over a full dataset:
     - Pareto compliance
@@ -155,7 +155,7 @@ def format_evaluation_report(report: EvaluationReport) -> str:
     """Format an EvaluationReport as readable text."""
     lines: list[str] = []
     lines.append("=" * 72)
-    lines.append("[EVALUATION] Safiri AI Dataset Report")
+    lines.append("[EVALUATION] Shipment Route Optimization & Recommendation System Dataset Report")
     lines.append("=" * 72)
     lines.append(
         f"   Shipments: {report.n_shipments} | Routes: {report.n_routes} "

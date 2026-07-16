@@ -1,4 +1,4 @@
-"""Data models for the Safiri AI shipment route optimization system.
+"""Data models for the Shipment Route Optimization & Recommendation System shipment route optimization system.
 
 Defines the core domain objects: Leg, Route, Shipment, and Recommendation.
 All models use dataclasses for clean structure and support JSON serialization.
