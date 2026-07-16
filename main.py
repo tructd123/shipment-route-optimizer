@@ -1,4 +1,4 @@
-"""CLI entry point for Safiri AI — Shipment Route Optimizer.
+"""CLI entry point for Shipment Route Optimization & Recommendation System — Shipment Route Optimizer.
 
 Usage examples:
     python main.py --shipment-id S001
@@ -28,7 +28,7 @@ def _build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="safiri",
         description=(
-            "Safiri AI — Recommend optimal shipment routes based on "
+            "Shipment Route Optimization & Recommendation System — Recommend optimal shipment routes based on "
             "multi-criteria weighted scoring."
         ),
     )
@@ -183,7 +183,7 @@ def main(argv: list[str] | None = None) -> None:
 
     if selected:
         header = (
-            f"Safiri AI - Route Recommendations\n"
+            f"Shipment Route Optimization & Recommendation System - Route Recommendations\n"
             f"Profile: {args.profile} | Weights: {recommender.weights}\n"
             f"{'=' * 72}\n"
         )

@@ -1,4 +1,4 @@
-"""Streamlit interactive demo for Safiri AI.
+"""Streamlit interactive demo for Shipment Route Optimization & Recommendation System.
 
 Launch with:
     streamlit run app.py
@@ -128,13 +128,13 @@ def _run_recommendation(
 
 def main() -> None:
     st.set_page_config(
-        page_title="Safiri AI — Route Recommender",
+        page_title="Shipment Route Optimization & Recommendation System — Route Recommender",
         page_icon="📦",
         layout="wide",
     )
     _init_session()
 
-    st.title("Safiri AI — Shipment Route Recommender")
+    st.title("Shipment Route Optimization & Recommendation System — Shipment Route Recommender")
     st.caption(
         "Multi-criteria decision support: cost, time, delay risk, "
         "congestion, and geopolitical risk."
