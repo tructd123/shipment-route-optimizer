@@ -1,4 +1,4 @@
-"""Synthetic dataset generator for Safiri AI.
+"""Synthetic dataset generator for Shipment Route Optimization & Recommendation System.
 
 Generates 30 shipments with 3–5 route options each, covering realistic
 trade-off scenarios between cost, transit time, and risk.
